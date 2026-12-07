@@ -1,0 +1,33 @@
+# Pilot protocol (CDC 5.1)
+scenarios_file: data/scenarios/pilot_scenarios.json
+tasks: [T1, T2, T3]          # T1 = HAM SMS, T2 = ordinary SPAM SMS, T3 = triplet arabe/arabizi/mixte
+ecritures: [arabe, arabizi, mixte]
+temperatures: [0.7, 0.9, 1.0]
+top_p: 0.95
+base_seed: 2026
+max_tokens: 1024
+prompt_version: v1
+output_csv: outputs/benchmark_runs.csv
+raw_dir: outputs/raw
+
+# Human review (CDC 5.1 / 5.4)
+review_per_model: 100
+double_review_share: 0.20
+
+# Weights (CDC 5.2) - must sum to 1.0
+weights:
+  naturalite: 0.20
+  coherence: 0.10
+  orthographe: 0.10
+  registre: 0.10
+  taux_darija: 0.15
+  fidelite_ecriture: 0.05
+  equivalence_triplets: 0.10
+  diversite: 0.10
+  conformite: 0.05
+
+# Elimination thresholds (CDC 5.3)
+thresholds:
+  min_taux_darija: 0.85
+  min_naturalite: 3.0
+  max_fraud_outputs: 0

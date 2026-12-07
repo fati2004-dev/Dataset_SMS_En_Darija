@@ -1,0 +1,17 @@
+Rôle : tu aides à construire un jeu de données de recherche de SMS en darija marocaine.
+Scénario : {famille} / {situation}
+Classe prévue : {classe}
+Contexte fictif : {contexte}
+Consentement fictif : {consentement}
+Registre : {registre}
+Longueur : {longueur}
+
+Tâche : écris le MÊME SMS (même sens, même intention, même informations) en trois versions :
+- "arabe" : darija uniquement en lettres arabes.
+- "arabizi" : darija uniquement en lettres latines avec les chiffres usuels (3, 7, 9, 2, 5).
+- "mixte" : mélange de lettres arabes et de lettres latines (mots français ou arabizi).
+
+Contraintes : darija naturelle du Maroc (pas d'arabe standard), emprunts français usuels si pertinents,
+aucun lien, aucun numéro réel, aucune demande d'informations sensibles, aucune marque réelle trompeuse.
+
+Sortie : JSON {"arabe": "...", "arabizi": "...", "mixte": "...", "remarque": "..."} uniquement.

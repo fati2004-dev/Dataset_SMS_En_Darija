@@ -1,0 +1,28 @@
+# Production run: first 4 000 HAM SMS (after the pilot has chosen the roles, CDC 6)
+dataset_version: v1
+classe: HAM
+target: 4000
+catalog_file: data/scenarios/ham_catalog.json
+prompt_version: v1
+seed: 2026
+top_p: 0.95
+temperature_choices: [0.8, 0.9, 1.0]
+max_tokens: 1024
+max_retries: 3
+near_duplicate_threshold: 0.80     # char 4-gram Jaccard inside the same family
+max_share_per_model: 0.40          # CDC 6: no model writes more than 40 % of a class
+
+ecriture_split: {arabe: 0.34, arabizi: 0.33, mixte: 0.33}
+longueur_split: {courte: 0.35, moyenne: 0.45, longue: 0.20}
+registre_split: {familier: 0.55, neutre: 0.30, formel: 0.15}
+
+# Roles decided after the pilot. Names must exist in config/models.yaml.
+# Shares are normalised; none may exceed max_share_per_model.
+roles:
+  - {model: claude-sonnet,        role: generateur_principal,   share: 0.40}
+  - {model: atlas-chat-9b-local,  role: generateur_secondaire,  share: 0.25}
+  - {model: gemini-flash,         role: generateur_secondaire,  share: 0.20}
+  - {model: qwen3-local,          role: generateur_secondaire,  share: 0.15}
+fallback_model: atlas-chat-9b-local   # "secours local" (CDC 6)
+
+out_dir: data/generated

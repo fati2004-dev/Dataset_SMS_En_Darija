@@ -1,0 +1,196 @@
+# ---------------------------------------------------------------------------
+# Candidate models for the DARIJA SMS Bench pilot (CDC section 4).
+#
+# BEFORE THE CAMPAIGN (CDC 4): verify each `model` string, then FREEZE it.
+#   - Ollama: the digest is recorded automatically in benchmark_runs.csv
+#   - Hugging Face: the commit hash is recorded automatically
+#   - APIs: use a dated / pinned model ID when the provider offers one
+# Run `python -m src.check_env` to see which models are reachable.
+#
+# backend:  ollama | hf_api | hf_local | gemini | openai | anthropic | openai_compat | mock
+# enabled:  false = skipped by every script
+# ---------------------------------------------------------------------------
+
+models:
+
+  # ---------- Proprietary (API) -------------------------------------------
+  - name: claude-sonnet
+    backend: anthropic
+    model: claude-sonnet-5-5          # pinned ID; check console.anthropic.com
+    provider: Anthropic
+    family: claude
+    enabled: false            # no ANTHROPIC_API_KEY yet
+    price_in_per_mtok: null           # fill from provider pricing page if you want cost_usd
+    price_out_per_mtok: null
+
+  - name: claude-haiku
+    backend: anthropic
+    model: claude-haiku-5-5
+    provider: Anthropic
+    family: claude
+    enabled: false
+
+  - name: gpt
+    backend: openai
+    model: gpt-5.5-2026-04-23         # pinned, verified 2026-12-06 (paid)
+    provider: OpenAI
+    family: gpt
+    enabled: false            # paid API: enable when budget allows
+
+  - name: gemini-flash
+    backend: gemini
+    model: gemini-2.5-flash           # verified with --list-gemini 2026-12-06 (free tier)
+    provider: Google
+    family: gemini
+    enabled: true
+
+  - name: gemini-pro
+    backend: gemini
+    model: gemini-3-pro               # VERIFY
+    provider: Google
+    family: gemini
+    enabled: false
+
+  # ---------- More free models on the SAME Gemini key (each has its own daily quota) ---
+  # verified with --list-gemini and a test call on 2026-12-06
+  - name: gemini-31-flash-lite
+    backend: gemini
+    model: gemini-3.1-flash-lite
+    provider: Google
+    family: gemini
+    enabled: true
+
+  - name: gemma4-26b-api
+    backend: gemini
+    model: gemma-4-26b-a4b-it
+    provider: Google (open-weight Gemma, via Gemini API)
+    family: gemma
+    enabled: true
+
+  - name: gemma4-31b-api
+    backend: gemini
+    model: gemma-4-31b-it
+    provider: Google (open-weight Gemma, via Gemini API)
+    family: gemma
+    enabled: true
+
+  # ---------- Open-weight generalists (run locally with Ollama) -----------
+  - name: qwen3-local
+    backend: ollama
+    model: qwen3:8b                   # bigger machine: qwen3:32b
+    provider: Alibaba (Ollama)
+    family: qwen
+    enabled: false            # needs bigger PC
+
+  - name: gemma3-local
+    backend: ollama
+    model: gemma3:12b                 # 27B if you have >= 24 GB RAM/VRAM
+    provider: Google (Ollama)
+    family: gemma
+    enabled: false
+
+  - name: llama-local
+    backend: ollama
+    model: llama3.1:8b
+    provider: Meta (Ollama)
+    family: llama
+    enabled: false
+
+  # ---------- Darija specialists ------------------------------------------
+  # Atlas-Chat 9B as GGUF through Ollama (pull once, see README step 2):
+  #   ollama pull hf.co/QuantFactory/Atlas-Chat-9B-GGUF:Q4_K_M
+  - name: atlas-chat-9b-local
+    backend: ollama
+    model: hf.co/QuantFactory/Atlas-Chat-9B-GGUF:Q4_K_M
+    provider: MBZUAI-Paris (Ollama GGUF)
+    family: atlas
+    enabled: false            # needs bigger PC (no GPU here)
+
+  # Atlas-Chat 27B (needs ~17 GB): ollama pull BLKWDS/atlas-chat:q4
+  - name: atlas-chat-27b-local
+    backend: ollama
+    model: BLKWDS/atlas-chat:q4
+    provider: MBZUAI-Paris (Ollama, community quant)
+    family: atlas
+    enabled: false
+
+  # Same models through Hugging Face (only if a provider serves them on the HF router)
+  - name: atlas-chat-9b-hfapi
+    backend: hf_api
+    model: MBZUAI-Paris/Atlas-Chat-9B   # NOT served on HF router (checked 2026-12-06)
+    provider: Hugging Face router
+    family: atlas
+    enabled: false
+
+  # Local transformers (GPU recommended). Good for Colab / Kaggle.
+  - name: atlas-chat-2b-hflocal
+    backend: hf_local
+    model: MBZUAI-Paris/Atlas-Chat-2B
+    provider: Hugging Face (transformers)
+    family: atlas
+    enabled: false
+
+  - name: gemmaroc-27b-hfapi
+    backend: hf_api
+    model: VERIFY/GemMaroc-27B        # NOT served on HF router (checked 2026-12-06)
+    provider: Hugging Face router
+    family: gemmaroc
+    enabled: false
+
+  # Any OpenAI-compatible API (DeepSeek, Mistral, Groq, OpenRouter...)
+  - name: deepseek
+    backend: openai_compat
+    model: deepseek-v4-pro
+    base_url: https://api.deepseek.com
+    api_key_env: DEEPSEEK_API_KEY
+    provider: DeepSeek
+    family: deepseek
+    enabled: false            # paid API
+
+  - name: mistral
+    backend: openai_compat
+    model: mistral-medium-2604        # pinned, verified 2026-12-06 (free Experiment tier)
+    base_url: https://api.mistral.ai/v1
+    api_key_env: MISTRAL_API_KEY
+    provider: Mistral AI
+    family: mistral
+    enabled: true
+
+  # ---------- Free open-weight models through the Hugging Face router -------
+  # (verified on router.huggingface.co 2026-12-06; free HF accounts get small monthly credits)
+  - name: gemma3-27b-hfapi
+    backend: hf_api
+    model: google/gemma-3-27b-it
+    provider: Hugging Face router
+    family: gemma
+    enabled: true
+
+  - name: qwen3-32b-hfapi
+    backend: hf_api
+    model: Qwen/Qwen3-32B
+    provider: Hugging Face router
+    family: qwen
+    enabled: true
+
+  - name: llama33-70b-hfapi
+    backend: hf_api
+    model: meta-llama/Llama-3.3-70B-Instruct
+    provider: Hugging Face router
+    family: llama
+    enabled: true
+
+  # ---------- Small local model, ONLY to test the pipeline on this PC ------
+  - name: llama32-3b-local-TEST
+    backend: ollama
+    model: llama3.2:3b
+    provider: Meta (Ollama)
+    family: llama
+    enabled: true
+
+  # ---------- Fake model to test the pipeline without keys or GPU ---------
+  - name: mock
+    backend: mock
+    model: mock-v1
+    provider: local test
+    family: mock
+    enabled: false

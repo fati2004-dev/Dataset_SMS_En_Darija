@@ -1,0 +1,6 @@
+# Only for backend: hf_local (run Hugging Face models with your own GPU / Colab / Kaggle)
+-r requirements.txt
+torch
+transformers>=4.45
+accelerate
+bitsandbytes

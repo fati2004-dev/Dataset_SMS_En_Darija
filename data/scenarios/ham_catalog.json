@@ -1,0 +1,150 @@
+{
+  "classe": "HAM",
+  "version": "v1",
+  "note": "Familles actives (A) du périmètre HAM. Chaque situation est fictive. Les SMS générés ne sont jamais envoyés.",
+  "villes": ["Casablanca", "Rabat", "Marrakech", "Fès", "Tanger", "Agadir", "Oujda", "El Jadida", "Meknès", "Kénitra", "Tétouan", "Safi"],
+  "familles": {
+    "famille_proches": {
+      "expediteurs": ["mère", "père", "frère", "sœur", "tante", "cousin", "grand-mère", "oncle"],
+      "situations": [
+        "rappeler le couscous du vendredi chez les parents",
+        "demander d'acheter du pain et du lait en rentrant",
+        "prévenir d'un retard à cause des embouteillages",
+        "féliciter pour la réussite au bac",
+        "demander des nouvelles de la grand-mère malade",
+        "organiser qui ramène le mouton pour l'Aïd",
+        "demander de prêter la voiture pour le week-end",
+        "dire que les clés sont chez la voisine",
+        "inviter au ftour pendant le Ramadan",
+        "demander de rappeler quand on est libre",
+        "annoncer l'arrivée à la gare dans une heure",
+        "rappeler de prendre les médicaments du père"
+      ]
+    },
+    "amis": {
+      "expediteurs": ["ami", "amie", "colocataire", "ami d'enfance"],
+      "situations": [
+        "proposer un café en fin d'après-midi",
+        "organiser pour regarder le match ce soir",
+        "demander de rendre un livre prêté",
+        "souhaiter un joyeux anniversaire",
+        "proposer un covoiturage pour aller à la plage",
+        "s'excuser d'avoir raté un appel",
+        "partager une bonne nouvelle d'embauche",
+        "demander une recommandation de restaurant",
+        "organiser une sortie à la médina samedi",
+        "demander si on est bien rentré"
+      ]
+    },
+    "travail": {
+      "expediteurs": ["collègue", "chef d'équipe", "responsable RH", "client habituel"],
+      "situations": [
+        "prévenir que la réunion est déplacée à 15h",
+        "demander d'envoyer le rapport avant ce soir",
+        "signaler une absence pour raison de santé",
+        "féliciter un collègue pour sa promotion",
+        "confirmer la livraison du matériel au chantier",
+        "demander de couvrir un shift demain",
+        "rappeler la date limite de dépôt des congés",
+        "informer que le bureau ferme plus tôt vendredi"
+      ]
+    },
+    "etudes": {
+      "expediteurs": ["camarade de classe", "délégué de classe", "professeur", "administration de l'école"],
+      "situations": [
+        "annoncer que l'examen est reporté à la semaine prochaine",
+        "proposer un groupe de révision à la bibliothèque",
+        "demander les notes du dernier cours",
+        "informer que les résultats sont affichés",
+        "rappeler la date limite d'inscription",
+        "demander de l'aide pour un TP",
+        "informer d'un changement de salle",
+        "rappeler de rendre le projet sur la plateforme de l'école"
+      ]
+    },
+    "sante": {
+      "expediteurs": ["cabinet médical", "dentiste", "laboratoire d'analyses", "pharmacie du quartier"],
+      "situations": [
+        "rappeler un rendez-vous chez le médecin demain matin",
+        "informer que les résultats d'analyses sont prêts à retirer sur place",
+        "informer que le médicament commandé est arrivé à la pharmacie",
+        "proposer de déplacer un rendez-vous dentaire",
+        "rappeler de venir à jeun pour la prise de sang"
+      ]
+    },
+    "banque_notifications": {
+      "expediteurs": ["agence bancaire fictive", "conseiller bancaire"],
+      "situations": [
+        "informer que la nouvelle carte est disponible à l'agence",
+        "confirmer un rendez-vous avec le conseiller à l'agence",
+        "informer que l'agence sera fermée pendant les jours fériés",
+        "rappeler de passer à l'agence pour signer un document"
+      ]
+    },
+    "livraison_commandes": {
+      "expediteurs": ["livreur", "boutique en ligne fictive", "épicier du quartier"],
+      "situations": [
+        "prévenir que le livreur arrive dans 10 minutes",
+        "informer que le colis a été laissé chez le voisin",
+        "confirmer que la commande est prête à récupérer",
+        "demander à quelle heure livrer la commande",
+        "informer que la bonbonne de gaz est livrée demain"
+      ]
+    },
+    "administration": {
+      "expediteurs": ["commune", "arrondissement", "service administratif"],
+      "situations": [
+        "informer qu'un document demandé est prêt à retirer au guichet",
+        "rappeler un rendez-vous au guichet de l'arrondissement",
+        "informer des horaires d'ouverture pendant le Ramadan"
+      ]
+    },
+    "telecom_services": {
+      "expediteurs": ["opérateur télécom fictif", "fournisseur internet fictif", "régie d'eau et d'électricité fictive"],
+      "situations": [
+        "confirmer qu'une recharge a été effectuée",
+        "prévenir que le forfait internet est presque épuisé",
+        "annoncer une coupure d'électricité programmée dans le quartier",
+        "confirmer la visite d'un technicien pour la fibre"
+      ]
+    },
+    "commerce_sollicite": {
+      "expediteurs": ["tailleur", "restaurant", "salon de coiffure", "garage", "pressing"],
+      "situations": [
+        "informer que la djellaba est prête chez le tailleur",
+        "confirmer une réservation de table pour samedi",
+        "rappeler un rendez-vous chez le coiffeur",
+        "informer que la voiture est réparée au garage",
+        "informer que les vêtements sont prêts au pressing"
+      ]
+    },
+    "transport": {
+      "expediteurs": ["chauffeur de taxi", "ami qui conduit", "agence de transport fictive"],
+      "situations": [
+        "prévenir que le taxi attend devant la maison",
+        "informer d'un retard du car de voyage",
+        "confirmer l'heure de départ du covoiturage",
+        "demander l'adresse exacte pour venir chercher"
+      ]
+    },
+    "voisinage_quartier": {
+      "expediteurs": ["voisin", "syndic de l'immeuble", "gardien de l'immeuble"],
+      "situations": [
+        "prévenir d'une coupure d'eau pour travaux dans l'immeuble",
+        "inviter à la réunion du syndic dimanche",
+        "demander de déplacer la voiture qui bloque le garage",
+        "rappeler de payer la cotisation du gardien"
+      ]
+    },
+    "evenements": {
+      "expediteurs": ["famille", "ami", "collègue"],
+      "situations": [
+        "inviter à un mariage le mois prochain",
+        "présenter des condoléances",
+        "inviter à une 'aqiqa pour un nouveau-né",
+        "féliciter pour des fiançailles",
+        "inviter à une fête de remise de diplôme"
+      ]
+    }
+  }
+}

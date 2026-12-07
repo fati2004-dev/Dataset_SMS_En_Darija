@@ -1,0 +1,98 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "0 · Check models",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.check_env",
+      "args": [
+        "--ping"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "1 · Build 40 pilot scenarios",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.build_scenarios",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2 · Test pipeline (mock)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.run_benchmark",
+      "args": [
+        "--models",
+        "mock",
+        "--limit",
+        "2"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3 · Run benchmark (enabled models)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.run_benchmark",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4 · Make blind review sheets",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.make_review_sheet",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "5 · Score & rank",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.score",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "6 · Plan 4000 HAM",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.generate_ham",
+      "args": [
+        "--plan-only"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "7 · Generate 4000 HAM",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.generate_ham",
+      "args": [
+        "--workers",
+        "2"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "8 · Validate + checksums",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.validate",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

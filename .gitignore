@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+review/_key_DO_NOT_OPEN.csv

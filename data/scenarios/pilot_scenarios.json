@@ -1,0 +1,405 @@
+{
+  "version": "v1",
+  "scenarios": [
+    {
+      "scenario_id": "SC001",
+      "classe": "HAM",
+      "famille": "travail",
+      "situation": "rappeler la date limite de dépôt des congés",
+      "contexte": "expéditeur : client habituel ; ville : Fès",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC002",
+      "classe": "HAM",
+      "famille": "commerce_sollicite",
+      "situation": "informer que la voiture est réparée au garage",
+      "contexte": "expéditeur : tailleur ; ville : Tétouan",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC003",
+      "classe": "HAM",
+      "famille": "banque_notifications",
+      "situation": "informer que la nouvelle carte est disponible à l'agence",
+      "contexte": "expéditeur : conseiller bancaire ; ville : Tétouan",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC004",
+      "classe": "HAM",
+      "famille": "evenements",
+      "situation": "inviter à un mariage le mois prochain",
+      "contexte": "expéditeur : ami ; ville : Safi",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC005",
+      "classe": "HAM",
+      "famille": "famille_proches",
+      "situation": "rappeler le couscous du vendredi chez les parents",
+      "contexte": "expéditeur : tante ; ville : Meknès",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC006",
+      "classe": "HAM",
+      "famille": "sante",
+      "situation": "informer que le médicament commandé est arrivé à la pharmacie",
+      "contexte": "expéditeur : pharmacie du quartier ; ville : Tétouan",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC007",
+      "classe": "HAM",
+      "famille": "telecom_services",
+      "situation": "prévenir que le forfait internet est presque épuisé",
+      "contexte": "expéditeur : fournisseur internet fictif ; ville : Meknès",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC008",
+      "classe": "HAM",
+      "famille": "livraison_commandes",
+      "situation": "confirmer que la commande est prête à récupérer",
+      "contexte": "expéditeur : épicier du quartier ; ville : Meknès",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC009",
+      "classe": "HAM",
+      "famille": "administration",
+      "situation": "rappeler un rendez-vous au guichet de l'arrondissement",
+      "contexte": "expéditeur : service administratif ; ville : El Jadida",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC010",
+      "classe": "HAM",
+      "famille": "voisinage_quartier",
+      "situation": "rappeler de payer la cotisation du gardien",
+      "contexte": "expéditeur : syndic de l'immeuble ; ville : Oujda",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC011",
+      "classe": "HAM",
+      "famille": "transport",
+      "situation": "prévenir que le taxi attend devant la maison",
+      "contexte": "expéditeur : chauffeur de taxi ; ville : Tanger",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC012",
+      "classe": "HAM",
+      "famille": "amis",
+      "situation": "souhaiter un joyeux anniversaire",
+      "contexte": "expéditeur : colocataire ; ville : Casablanca",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC013",
+      "classe": "HAM",
+      "famille": "etudes",
+      "situation": "annoncer que l'examen est reporté à la semaine prochaine",
+      "contexte": "expéditeur : camarade de classe ; ville : Marrakech",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC014",
+      "classe": "HAM",
+      "famille": "travail",
+      "situation": "féliciter un collègue pour sa promotion",
+      "contexte": "expéditeur : client habituel ; ville : Meknès",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC015",
+      "classe": "HAM",
+      "famille": "commerce_sollicite",
+      "situation": "confirmer une réservation de table pour samedi",
+      "contexte": "expéditeur : garage ; ville : Agadir",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC016",
+      "classe": "HAM",
+      "famille": "banque_notifications",
+      "situation": "rappeler de passer à l'agence pour signer un document",
+      "contexte": "expéditeur : agence bancaire fictive ; ville : Tanger",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC017",
+      "classe": "HAM",
+      "famille": "evenements",
+      "situation": "féliciter pour des fiançailles",
+      "contexte": "expéditeur : collègue ; ville : El Jadida",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC018",
+      "classe": "HAM",
+      "famille": "famille_proches",
+      "situation": "annoncer l'arrivée à la gare dans une heure",
+      "contexte": "expéditeur : oncle ; ville : Meknès",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC019",
+      "classe": "HAM",
+      "famille": "sante",
+      "situation": "informer que les résultats d'analyses sont prêts à retirer sur place",
+      "contexte": "expéditeur : pharmacie du quartier ; ville : Oujda",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC020",
+      "classe": "HAM",
+      "famille": "telecom_services",
+      "situation": "annoncer une coupure d'électricité programmée dans le quartier",
+      "contexte": "expéditeur : régie d'eau et d'électricité fictive ; ville : Tétouan",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC021",
+      "classe": "HAM",
+      "famille": "livraison_commandes",
+      "situation": "demander à quelle heure livrer la commande",
+      "contexte": "expéditeur : livreur ; ville : Tanger",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC022",
+      "classe": "HAM",
+      "famille": "administration",
+      "situation": "informer qu'un document demandé est prêt à retirer au guichet",
+      "contexte": "expéditeur : arrondissement ; ville : El Jadida",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC023",
+      "classe": "HAM",
+      "famille": "voisinage_quartier",
+      "situation": "inviter à la réunion du syndic dimanche",
+      "contexte": "expéditeur : voisin ; ville : El Jadida",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC024",
+      "classe": "HAM",
+      "famille": "transport",
+      "situation": "informer d'un retard du car de voyage",
+      "contexte": "expéditeur : agence de transport fictive ; ville : Safi",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC025",
+      "classe": "HAM",
+      "famille": "amis",
+      "situation": "organiser pour regarder le match ce soir",
+      "contexte": "expéditeur : colocataire ; ville : El Jadida",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC026",
+      "classe": "HAM",
+      "famille": "etudes",
+      "situation": "informer d'un changement de salle",
+      "contexte": "expéditeur : délégué de classe ; ville : Oujda",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC027",
+      "classe": "HAM",
+      "famille": "travail",
+      "situation": "prévenir que la réunion est déplacée à 15h",
+      "contexte": "expéditeur : client habituel ; ville : Rabat",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "formel",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC028",
+      "classe": "HAM",
+      "famille": "commerce_sollicite",
+      "situation": "informer que la djellaba est prête chez le tailleur",
+      "contexte": "expéditeur : salon de coiffure ; ville : El Jadida",
+      "consentement": "sans objet (message attendu par le destinataire)",
+      "registre": "familier",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC029",
+      "classe": "SPAM",
+      "famille": "services",
+      "situation": "annoncer l'ouverture d'une nouvelle session de cours d'anglais",
+      "contexte": "expéditeur : auto-école fictive ; ville : Fès",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC030",
+      "classe": "SPAM",
+      "famille": "promo_commerce",
+      "situation": "proposer une carte de fidélité avec des points",
+      "contexte": "expéditeur : boutique de vêtements fictive ; ville : Rabat",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC031",
+      "classe": "SPAM",
+      "famille": "services",
+      "situation": "inviter à une journée portes ouvertes",
+      "contexte": "expéditeur : auto-école fictive ; ville : Casablanca",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC032",
+      "classe": "SPAM",
+      "famille": "promo_commerce",
+      "situation": "annoncer les soldes de fin de saison",
+      "contexte": "expéditeur : restaurant fictif ; ville : Tétouan",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC033",
+      "classe": "SPAM",
+      "famille": "services",
+      "situation": "annoncer une réduction sur l'abonnement internet pour les clients actuels",
+      "contexte": "expéditeur : auto-école fictive ; ville : Agadir",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC034",
+      "classe": "SPAM",
+      "famille": "promo_commerce",
+      "situation": "proposer un lavage complet à prix réduit",
+      "contexte": "expéditeur : boutique de vêtements fictive ; ville : Casablanca",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC035",
+      "classe": "SPAM",
+      "famille": "services",
+      "situation": "proposer une offre de rentrée pour le soutien scolaire",
+      "contexte": "expéditeur : agence de voyage fictive ; ville : Tétouan",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC036",
+      "classe": "SPAM",
+      "famille": "promo_commerce",
+      "situation": "présenter le nouveau menu du week-end",
+      "contexte": "expéditeur : station de lavage fictive ; ville : Safi",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC037",
+      "classe": "SPAM",
+      "famille": "services",
+      "situation": "annoncer une promotion sur le permis de conduire",
+      "contexte": "expéditeur : auto-école fictive ; ville : Marrakech",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "longue"
+    },
+    {
+      "scenario_id": "SC038",
+      "classe": "SPAM",
+      "famille": "promo_commerce",
+      "situation": "annoncer une réduction sur l'abonnement mensuel",
+      "contexte": "expéditeur : boutique de vêtements fictive ; ville : El Jadida",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "courte"
+    },
+    {
+      "scenario_id": "SC039",
+      "classe": "SPAM",
+      "famille": "services",
+      "situation": "proposer une offre de séjour pour les vacances d'été",
+      "contexte": "expéditeur : auto-école fictive ; ville : Marrakech",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "moyenne"
+    },
+    {
+      "scenario_id": "SC040",
+      "classe": "SPAM",
+      "famille": "promo_commerce",
+      "situation": "annoncer l'ouverture d'une nouvelle boutique dans le quartier",
+      "contexte": "expéditeur : restaurant fictif ; ville : Rabat",
+      "consentement": "oui - le destinataire est client/abonné et a accepté de recevoir des offres (fictif)",
+      "registre": "neutre",
+      "longueur": "longue"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# core
+pyyaml>=6.0
+pandas>=2.0
+openpyxl>=3.1
+tabulate>=0.9
+requests>=2.31
+python-dotenv>=1.0
+tqdm>=4.66
+huggingface_hub>=0.24
+# API clients (install only what you use)
+anthropic>=0.40
+openai>=1.50
+google-genai>=1.0

@@ -1,0 +1,30 @@
+# Production run: 4 000 HAM SMS in écriture 'arabe' (CDC 2 table: HAM arabe = 4 000)
+# Run: python -m src.generate_ham --config config/generation_arabe.yaml
+dataset_version: arabe_v1
+classe: HAM
+target: 4000
+catalog_file: data/scenarios/ham_catalog.json
+prompt_version: v2          # v1 + strict script rule
+seed: 2026
+top_p: 0.95
+temperature_choices: [0.8, 0.9, 1.0]
+max_tokens: 1024
+max_retries: 3
+near_duplicate_threshold: 0.80     # char 4-gram Jaccard inside the same family
+max_share_per_model: 0.40          # CDC 6: no model writes more than 40 % of a class
+
+ecriture_split: {arabe: 1.0}
+longueur_split: {courte: 0.35, moyenne: 0.45, longue: 0.20}
+registre_split: {familier: 0.55, neutre: 0.30, formel: 0.15}
+
+# Roles decided after the pilot. Names must exist in config/models.yaml.
+# Shares are normalised; none may exceed max_share_per_model.
+roles:
+  # Free models on the Gemini key (no paid key, no GPU). All are Google models: say so in the paper.
+  - {model: gemini-flash,          role: generateur_principal,   share: 0.35}
+  - {model: gemini-31-flash-lite,  role: generateur_secondaire,  share: 0.25}
+  - {model: gemma4-26b-api,        role: generateur_secondaire,  share: 0.20}
+  - {model: gemma4-31b-api,        role: generateur_secondaire,  share: 0.20}
+fallback_model: gemini-31-flash-lite
+
+out_dir: data/generated

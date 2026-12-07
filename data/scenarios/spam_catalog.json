@@ -1,0 +1,38 @@
+{
+  "classe": "SPAM",
+  "version": "v1",
+  "note": "Prospection commerciale ordinaire, NON frauduleuse, avec consentement fictif documenté (CDC 3). Utilisé seulement pour la tâche T2 du pilote.",
+  "familles": {
+    "promo_commerce": {
+      "expediteurs": [
+        "salle de sport fictive",
+        "boutique de vêtements fictive",
+        "restaurant fictif",
+        "station de lavage fictive"
+      ],
+      "situations": [
+        "annoncer une réduction sur l'abonnement mensuel",
+        "annoncer les soldes de fin de saison",
+        "présenter le nouveau menu du week-end",
+        "proposer un lavage complet à prix réduit",
+        "annoncer l'ouverture d'une nouvelle boutique dans le quartier",
+        "proposer une carte de fidélité avec des points"
+      ]
+    },
+    "services": {
+      "expediteurs": [
+        "centre de langues fictif",
+        "agence de voyage fictive",
+        "auto-école fictive"
+      ],
+      "situations": [
+        "annoncer l'ouverture d'une nouvelle session de cours d'anglais",
+        "proposer une offre de séjour pour les vacances d'été",
+        "annoncer une promotion sur le permis de conduire",
+        "inviter à une journée portes ouvertes",
+        "proposer une offre de rentrée pour le soutien scolaire",
+        "annoncer une réduction sur l'abonnement internet pour les clients actuels"
+      ]
+    }
+  }
+}
