@@ -1,0 +1,25 @@
+# 100 HAM SMS, darija in Arabic script, 20 CDC families x 5 situations, paid Gemini key
+# Darija in Arabic script (prompt v3). Resume on a GPU machine with Atlas-Chat:
+#   python -m src.generate_ham --config config/generation_darija100.yaml --model atlas-chat-27b-local --fallback atlas-chat-9b-local
+dataset_version: darija100_v1
+classe: HAM
+target: 100
+catalog_file: data/scenarios/ham_catalog_cdc20.json
+prompt_version: v3          # v2 + strict Darija-not-MSA rule
+seed: 2026
+top_p: 0.95
+temperature_choices: [0.8, 0.9, 1.0]
+max_tokens: 1024
+max_retries: 3
+near_duplicate_threshold: 0.80
+max_share_per_model: 1.0     # single main model for this 100-SMS batch
+
+ecriture_split: {arabe: 1.0}
+longueur_split: {courte: 0.35, moyenne: 0.45, longue: 0.20}
+registre_split: {familier: 0.55, neutre: 0.30, formel: 0.15}
+
+roles:
+  - {model: gemini-4-argon, role: generateur_principal, share: 1.0}
+fallback_model: gemini-38-flash
+
+out_dir: data/generated

@@ -1,0 +1,101 @@
+﻿sms_id,scenario_id,famille,situation,expediteur,ville,ecriture,longueur,registre,modele_prevu,role,temperature,seed
+HAM-darija100_v1-00001,livraison-04,livraison,prévenir d'un léger retard de livraison,point relais,Rabat,arabe,courte,familier,gemini-4-argon,generateur_principal,0.8,20260
+HAM-darija100_v1-00002,famille_amis-02,famille_amis,annoncer une visite ce week-end,frère,Safi,arabe,longue,familier,gemini-4-argon,generateur_principal,0.9,20261
+HAM-darija100_v1-00003,emploi_assurance-03,emploi_assurance,rappeler de déposer les pièces pour le dossier d'assurance,agence d'assurance,Meknès,arabe,moyenne,formel,gemini-4-argon,generateur_principal,0.9,20262
+HAM-darija100_v1-00004,transport_mobilite-05,transport_mobilite,proposer de partager la voiture pour aller au travail,chauffeur de taxi,Casablanca,arabe,courte,formel,gemini-4-argon,generateur_principal,1.0,20263
+HAM-darija100_v1-00005,personnel-03,personnel,rappeler un rendez-vous chez le médecin demain,colocataire,Marrakech,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20264
+HAM-darija100_v1-00006,administration-03,administration,signaler qu'une pièce manque dans le dossier déposé,service administratif,Meknès,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.9,20265
+HAM-darija100_v1-00007,evenements_sport_associations-03,evenements_sport_associations,inviter à la réunion de l'association,entraîneur,Marrakech,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.9,20266
+HAM-darija100_v1-00008,telecoms_service-02,telecoms_service,rappeler l'échéance de paiement de la facture,opérateur télécom,Safi,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20267
+HAM-darija100_v1-00009,famille_amis-04,famille_amis,fixer un rendez-vous au café avec des amis,mère,Kénitra,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20268
+HAM-darija100_v1-00010,e_commerce-04,e_commerce,informer du remboursement d'un retour,vendeur sur une page de vente,Oujda,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20269
+HAM-darija100_v1-00011,evenements_sport_associations-04,evenements_sport_associations,envoyer le programme de la fête du quartier,association du quartier,Safi,arabe,longue,familier,gemini-4-argon,generateur_principal,1.0,20270
+HAM-darija100_v1-00012,immobilier_maintenance-01,immobilier_maintenance,confirmer une visite d'appartement,agent immobilier,Marrakech,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.9,20271
+HAM-darija100_v1-00013,telecoms_service-03,telecoms_service,confirmer la recharge du forfait,opérateur télécom,Marrakech,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20272
+HAM-darija100_v1-00014,telecoms_service-01,telecoms_service,informer que la facture du mois est disponible,opérateur télécom,Meknès,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20273
+HAM-darija100_v1-00015,evenements_sport_associations-02,evenements_sport_associations,rappeler l'entraînement de ce soir,club de sport,Agadir,arabe,longue,formel,gemini-4-argon,generateur_principal,0.8,20274
+HAM-darija100_v1-00016,banque-03,banque,informer que la nouvelle carte est disponible à l'agence,agence bancaire,Tanger,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.8,20275
+HAM-darija100_v1-00017,education-03,education,inviter à la réunion parents-professeurs,surveillant général,Kénitra,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20276
+HAM-darija100_v1-00018,abonnements_loisirs-05,abonnements_loisirs,confirmer la réservation de places au cinéma,médiathèque,Marrakech,arabe,longue,familier,gemini-4-argon,generateur_principal,0.8,20277
+HAM-darija100_v1-00019,evenements_sport_associations-05,evenements_sport_associations,annoncer l'annulation d'un match à cause de la pluie,entraîneur,El Jadida,arabe,longue,familier,gemini-4-argon,generateur_principal,0.8,20278
+HAM-darija100_v1-00020,sante-02,sante,rappeler de venir à jeun pour une prise de sang,cabinet médical,Oujda,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20279
+HAM-darija100_v1-00021,personnel-04,personnel,demander de récupérer un colis à sa place,collègue ami,Tétouan,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.8,20280
+HAM-darija100_v1-00022,education-02,education,annoncer un changement d'horaire des cours,professeur,El Jadida,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20281
+HAM-darija100_v1-00023,evenements_sport_associations-01,evenements_sport_associations,confirmer l'inscription au club de football,club de sport,Meknès,arabe,courte,familier,gemini-4-argon,generateur_principal,1.0,20282
+HAM-darija100_v1-00024,personnel-05,personnel,organiser les courses de la semaine,colocataire,Agadir,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20283
+HAM-darija100_v1-00025,telecoms_service-05,telecoms_service,confirmer le rendez-vous du technicien pour la fibre,service client internet,Kénitra,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20284
+HAM-darija100_v1-00026,livraison-05,livraison,confirmer que le colis a bien été livré chez le voisin,livreur,Rabat,arabe,longue,familier,gemini-4-argon,generateur_principal,0.8,20285
+HAM-darija100_v1-00027,reservations-05,reservations,confirmer le rendez-vous pour la vidange de la voiture,garage,Tanger,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20286
+HAM-darija100_v1-00028,abonnements_loisirs-01,abonnements_loisirs,rappeler le renouvellement de l'abonnement à la salle de sport,médiathèque,Marrakech,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20287
+HAM-darija100_v1-00029,reservations-01,reservations,confirmer un rendez-vous chez le coiffeur,garage,Meknès,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20288
+HAM-darija100_v1-00030,sante-03,sante,informer que le médicament commandé est arrivé à la pharmacie,pharmacie,Agadir,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20289
+HAM-darija100_v1-00031,e_commerce-02,e_commerce,informer que la commande est expédiée,service client e-commerce,El Jadida,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20290
+HAM-darija100_v1-00032,immobilier_maintenance-04,immobilier_maintenance,annoncer des travaux dans l'immeuble,plombier,Marrakech,arabe,courte,formel,gemini-4-argon,generateur_principal,0.8,20291
+HAM-darija100_v1-00033,tourisme_restauration-03,tourisme_restauration,envoyer le programme d'une excursion réservée,café,Fès,arabe,courte,familier,gemini-4-argon,generateur_principal,1.0,20292
+HAM-darija100_v1-00034,banque-02,banque,"confirmer un virement reçu, sans lien ni demande d'information",agence bancaire,Agadir,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20293
+HAM-darija100_v1-00035,commerce_retail-04,commerce_retail,prévenir qu'une retouche de vêtement est prête,librairie,Fès,arabe,courte,formel,gemini-4-argon,generateur_principal,0.8,20294
+HAM-darija100_v1-00036,abonnements_loisirs-03,abonnements_loisirs,confirmer l'inscription à un atelier de loisirs,cinéma,Safi,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20295
+HAM-darija100_v1-00037,services_publics-04,services_publics,rappeler le changement des horaires de collecte des déchets,service de collecte des déchets,Safi,arabe,moyenne,formel,gemini-4-argon,generateur_principal,0.8,20296
+HAM-darija100_v1-00038,services_publics-03,services_publics,informer du retour du courant après une panne,service d'électricité,Tanger,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20297
+HAM-darija100_v1-00039,education-05,education,informer que les bulletins de notes sont disponibles,école,Agadir,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20298
+HAM-darija100_v1-00040,famille_amis-03,famille_amis,demander des nouvelles après un voyage,cousine,Tanger,arabe,courte,familier,gemini-4-argon,generateur_principal,0.8,20299
+HAM-darija100_v1-00041,commerce_retail-02,commerce_retail,confirmer la réservation d'un article en magasin,épicerie du quartier,Fès,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20300
+HAM-darija100_v1-00042,tourisme_restauration-05,tourisme_restauration,répondre à une demande sur le menu du jour,riad,Meknès,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.8,20301
+HAM-darija100_v1-00043,livraison-03,livraison,demander si quelqu'un est à la maison pour réceptionner,service de livraison,Tanger,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20302
+HAM-darija100_v1-00044,telecoms_offres-01,telecoms_offres,envoyer le détail d'une offre internet demandée par le client en boutique,conseiller en boutique,Tétouan,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.9,20303
+HAM-darija100_v1-00045,famille_amis-01,famille_amis,inviter au repas du vendredi chez les parents,cousine,Casablanca,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20304
+HAM-darija100_v1-00046,telecoms_offres-03,telecoms_offres,répondre à une demande d'information sur les forfaits illimités,conseiller en boutique,Tétouan,arabe,longue,familier,gemini-4-argon,generateur_principal,0.9,20305
+HAM-darija100_v1-00047,reservations-04,reservations,proposer un nouveau créneau après une annulation,salle des fêtes,Rabat,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20306
+HAM-darija100_v1-00048,transport_mobilite-03,transport_mobilite,prévenir que le taxi est arrivé devant la porte,ami conducteur,Tétouan,arabe,longue,formel,gemini-4-argon,generateur_principal,1.0,20307
+HAM-darija100_v1-00049,telecoms_service-04,telecoms_service,annoncer une maintenance du réseau internet cette nuit,opérateur télécom,Oujda,arabe,longue,familier,gemini-4-argon,generateur_principal,0.9,20308
+HAM-darija100_v1-00050,services_publics-05,services_publics,confirmer l'intervention sur une fuite signalée,service de collecte des déchets,Agadir,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.8,20309
+HAM-darija100_v1-00051,services_publics-01,services_publics,annoncer une coupure d'eau programmée dans le quartier,service d'électricité,Safi,arabe,courte,familier,gemini-4-argon,generateur_principal,0.8,20310
+HAM-darija100_v1-00052,banque-05,banque,informer de la fermeture de l'agence pendant un jour férié,banque,Tanger,arabe,courte,familier,gemini-4-argon,generateur_principal,1.0,20311
+HAM-darija100_v1-00053,immobilier_maintenance-02,immobilier_maintenance,prévenir de l'arrivée du plombier demain matin,plombier,Marrakech,arabe,longue,familier,gemini-4-argon,generateur_principal,0.9,20312
+HAM-darija100_v1-00054,sante-05,sante,déplacer un rendez-vous à cause d'une absence du médecin,laboratoire d'analyses,El Jadida,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20313
+HAM-darija100_v1-00055,transport_mobilite-04,transport_mobilite,signaler des embouteillages et un retard,chauffeur de taxi,Casablanca,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20314
+HAM-darija100_v1-00056,administration-02,administration,rappeler un rendez-vous pour déposer un dossier,commune,Tétouan,arabe,courte,familier,gemini-4-argon,generateur_principal,0.8,20315
+HAM-darija100_v1-00057,immobilier_maintenance-05,immobilier_maintenance,confirmer la réparation de l'ascenseur,plombier,Agadir,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20316
+HAM-darija100_v1-00058,transport_mobilite-02,transport_mobilite,informer d'un changement d'horaire du train,service de train,El Jadida,arabe,longue,neutre,gemini-4-argon,generateur_principal,1.0,20317
+HAM-darija100_v1-00059,telecoms_offres-05,telecoms_offres,informer le client inscrit que l'offre qu'il attendait est disponible,conseiller en boutique,Kénitra,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20318
+HAM-darija100_v1-00060,e_commerce-01,e_commerce,confirmer une commande passée sur le site,vendeur sur une page de vente,Rabat,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20319
+HAM-darija100_v1-00061,banque-04,banque,rappeler le rendez-vous avec le conseiller à l'agence,banque,Meknès,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.8,20320
+HAM-darija100_v1-00062,commerce_retail-05,commerce_retail,répondre à une question du client sur les horaires d'ouverture,magasin d'électroménager,Marrakech,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20321
+HAM-darija100_v1-00063,livraison-01,livraison,annoncer le passage du livreur dans l'après-midi,livreur,El Jadida,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.8,20322
+HAM-darija100_v1-00064,professionnel-02,professionnel,demander la disponibilité du camion pour demain,magasinier,Safi,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20323
+HAM-darija100_v1-00065,administration-04,administration,confirmer la réception d'une demande administrative,commune,Kénitra,arabe,courte,formel,gemini-4-argon,generateur_principal,0.9,20324
+HAM-darija100_v1-00066,famille_amis-05,famille_amis,partager une bonne nouvelle familiale,tante,Meknès,arabe,moyenne,formel,gemini-4-argon,generateur_principal,1.0,20325
+HAM-darija100_v1-00067,abonnements_loisirs-02,abonnements_loisirs,informer que le livre réservé est disponible à la médiathèque,médiathèque,Rabat,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.8,20326
+HAM-darija100_v1-00068,education-04,education,rappeler une sortie scolaire et l'autorisation à signer,professeur,Oujda,arabe,longue,familier,gemini-4-argon,generateur_principal,0.8,20327
+HAM-darija100_v1-00069,education-01,education,informer les parents de l'absence de leur enfant ce matin,surveillant général,Meknès,arabe,courte,formel,gemini-4-argon,generateur_principal,1.0,20328
+HAM-darija100_v1-00070,administration-05,administration,annoncer les horaires d'ouverture du guichet pendant le Ramadan,arrondissement,Fès,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20329
+HAM-darija100_v1-00071,commerce_retail-03,commerce_retail,informer le client membre de la carte fidélité d'une remise qu'il a demandée,épicerie du quartier,Agadir,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20330
+HAM-darija100_v1-00072,sante-01,sante,confirmer le rendez-vous chez le médecin,pharmacie,Kénitra,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20331
+HAM-darija100_v1-00073,telecoms_offres-02,telecoms_offres,confirmer l'activation d'un pass internet demandé par le client,conseiller en boutique,El Jadida,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20332
+HAM-darija100_v1-00074,abonnements_loisirs-04,abonnements_loisirs,informer l'abonné des nouveaux horaires de la salle,club de loisirs,Casablanca,arabe,courte,formel,gemini-4-argon,generateur_principal,1.0,20333
+HAM-darija100_v1-00075,services_publics-02,services_publics,informer d'une coupure d'électricité pour maintenance,service d'électricité,Marrakech,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20334
+HAM-darija100_v1-00076,personnel-02,personnel,coordonner l'échange d'un livre prêté,voisin,Agadir,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.9,20335
+HAM-darija100_v1-00077,reservations-03,reservations,confirmer la réservation de la salle pour une fête,garage,Fès,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20336
+HAM-darija100_v1-00078,professionnel-03,professionnel,coordonner l'heure de livraison avec un client professionnel,collègue,Meknès,arabe,courte,familier,gemini-4-argon,generateur_principal,1.0,20337
+HAM-darija100_v1-00079,livraison-02,livraison,informer que le colis est disponible au point relais,service de livraison,Tanger,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.8,20338
+HAM-darija100_v1-00080,professionnel-05,professionnel,confirmer la réunion d'équipe de lundi,chef d'équipe,Oujda,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20339
+HAM-darija100_v1-00081,professionnel-01,professionnel,informer que le stock de marchandise est arrivé à l'entrepôt,collègue,El Jadida,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20340
+HAM-darija100_v1-00082,emploi_assurance-04,emploi_assurance,informer que le remboursement d'assurance est validé,service des ressources humaines,Meknès,arabe,longue,neutre,gemini-4-argon,generateur_principal,1.0,20341
+HAM-darija100_v1-00083,personnel-01,personnel,rappeler de prendre les clés avant de sortir,collègue ami,El Jadida,arabe,moyenne,formel,gemini-4-argon,generateur_principal,0.9,20342
+HAM-darija100_v1-00084,commerce_retail-01,commerce_retail,prévenir le client que le produit réservé est de nouveau en stock,épicerie du quartier,Agadir,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.8,20343
+HAM-darija100_v1-00085,reservations-02,reservations,rappeler la réservation au hammam demain,salon de coiffure,Meknès,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.8,20344
+HAM-darija100_v1-00086,emploi_assurance-01,emploi_assurance,convoquer à un entretien d'embauche,agence d'assurance,Meknès,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20345
+HAM-darija100_v1-00087,e_commerce-03,e_commerce,confirmer la réception d'un article retourné,vendeur sur une page de vente,Tétouan,arabe,courte,familier,gemini-4-argon,generateur_principal,0.8,20346
+HAM-darija100_v1-00088,tourisme_restauration-01,tourisme_restauration,confirmer une réservation de table pour ce soir,riad,Casablanca,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20347
+HAM-darija100_v1-00089,tourisme_restauration-04,tourisme_restauration,informer que la commande à emporter est prête,riad,Fès,arabe,moyenne,formel,gemini-4-argon,generateur_principal,0.9,20348
+HAM-darija100_v1-00090,sante-04,sante,prévenir que les résultats d'analyses sont prêts,clinique,Meknès,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20349
+HAM-darija100_v1-00091,tourisme_restauration-02,tourisme_restauration,confirmer la réservation d'une chambre au riad,agence de voyage,Safi,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20350
+HAM-darija100_v1-00092,emploi_assurance-05,emploi_assurance,informer de l'arrivée de l'attestation de travail demandée,service des ressources humaines,Meknès,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20351
+HAM-darija100_v1-00093,emploi_assurance-02,emploi_assurance,confirmer la date de début du contrat,agence d'assurance,Agadir,arabe,courte,formel,gemini-4-argon,generateur_principal,1.0,20352
+HAM-darija100_v1-00094,telecoms_offres-04,telecoms_offres,confirmer le changement de forfait demandé par le client,conseiller en boutique,Meknès,arabe,longue,familier,gemini-4-argon,generateur_principal,1.0,20353
+HAM-darija100_v1-00095,professionnel-04,professionnel,signaler qu'une machine est réparée et disponible,magasinier,Marrakech,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20354
+HAM-darija100_v1-00096,immobilier_maintenance-03,immobilier_maintenance,rappeler le paiement du loyer du mois,propriétaire,Safi,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20355
+HAM-darija100_v1-00097,transport_mobilite-01,transport_mobilite,confirmer une réservation de billet de bus,service de train,Tétouan,arabe,longue,neutre,gemini-4-argon,generateur_principal,1.0,20356
+HAM-darija100_v1-00098,e_commerce-05,e_commerce,répondre à une question du client sur la taille d'un article,boutique en ligne,Tétouan,arabe,moyenne,formel,gemini-4-argon,generateur_principal,0.8,20357
+HAM-darija100_v1-00099,administration-01,administration,informer que le document demandé est prêt à être retiré,service administratif,Tanger,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20358
+HAM-darija100_v1-00100,banque-01,banque,notifier le versement du salaire sur le compte,banque,Tanger,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20359

@@ -1,0 +1,228 @@
+{
+  "classe": "HAM",
+  "version": "cdc20_v1",
+  "note": "Les 20 familles du CDC (section 3), 5 situations HAM chacune = 100 situations. Pour les familles HAM/SPAM, seules des communications sollicitées ou attendues (HAM) figurent ici, y compris des offres commerciales légitimes demandées par le client (CDC : éviter un dataset artificiellement facile). Statut CDC : A = périmètre actif, P = extension proposée (à valider scientifiquement).",
+  "villes": ["Casablanca", "Rabat", "Marrakech", "Fès", "Tanger", "Agadir", "Oujda", "El Jadida", "Meknès", "Kénitra", "Tétouan", "Safi"],
+  "familles": {
+    "personnel": {
+      "statut_cdc": "A",
+      "expediteurs": ["ami proche", "colocataire", "collègue ami", "voisin"],
+      "situations": [
+        "rappeler de prendre les clés avant de sortir",
+        "coordonner l'échange d'un livre prêté",
+        "rappeler un rendez-vous chez le médecin demain",
+        "demander de récupérer un colis à sa place",
+        "organiser les courses de la semaine"
+      ]
+    },
+    "famille_amis": {
+      "statut_cdc": "P",
+      "expediteurs": ["mère", "frère", "sœur", "cousine", "ami d'enfance", "tante"],
+      "situations": [
+        "inviter au repas du vendredi chez les parents",
+        "annoncer une visite ce week-end",
+        "demander des nouvelles après un voyage",
+        "fixer un rendez-vous au café avec des amis",
+        "partager une bonne nouvelle familiale"
+      ]
+    },
+    "professionnel": {
+      "statut_cdc": "A",
+      "expediteurs": ["chef d'équipe", "magasinier", "collègue", "fournisseur habituel"],
+      "situations": [
+        "informer que le stock de marchandise est arrivé à l'entrepôt",
+        "demander la disponibilité du camion pour demain",
+        "coordonner l'heure de livraison avec un client professionnel",
+        "signaler qu'une machine est réparée et disponible",
+        "confirmer la réunion d'équipe de lundi"
+      ]
+    },
+    "banque": {
+      "statut_cdc": "A",
+      "expediteurs": ["banque", "agence bancaire"],
+      "situations": [
+        "notifier le versement du salaire sur le compte",
+        "confirmer un virement reçu, sans lien ni demande d'information",
+        "informer que la nouvelle carte est disponible à l'agence",
+        "rappeler le rendez-vous avec le conseiller à l'agence",
+        "informer de la fermeture de l'agence pendant un jour férié"
+      ]
+    },
+    "telecoms_service": {
+      "statut_cdc": "A",
+      "expediteurs": ["opérateur télécom", "service client internet"],
+      "situations": [
+        "informer que la facture du mois est disponible",
+        "rappeler l'échéance de paiement de la facture",
+        "confirmer la recharge du forfait",
+        "annoncer une maintenance du réseau internet cette nuit",
+        "confirmer le rendez-vous du technicien pour la fibre"
+      ]
+    },
+    "telecoms_offres": {
+      "statut_cdc": "A",
+      "expediteurs": ["opérateur télécom", "conseiller en boutique"],
+      "situations": [
+        "envoyer le détail d'une offre internet demandée par le client en boutique",
+        "confirmer l'activation d'un pass internet demandé par le client",
+        "répondre à une demande d'information sur les forfaits illimités",
+        "confirmer le changement de forfait demandé par le client",
+        "informer le client inscrit que l'offre qu'il attendait est disponible"
+      ]
+    },
+    "commerce_retail": {
+      "statut_cdc": "A",
+      "expediteurs": ["magasin d'électroménager", "boutique de vêtements", "épicerie du quartier", "librairie"],
+      "situations": [
+        "prévenir le client que le produit réservé est de nouveau en stock",
+        "confirmer la réservation d'un article en magasin",
+        "informer le client membre de la carte fidélité d'une remise qu'il a demandée",
+        "prévenir qu'une retouche de vêtement est prête",
+        "répondre à une question du client sur les horaires d'ouverture"
+      ]
+    },
+    "livraison": {
+      "statut_cdc": "A",
+      "expediteurs": ["livreur", "service de livraison", "point relais"],
+      "situations": [
+        "annoncer le passage du livreur dans l'après-midi",
+        "informer que le colis est disponible au point relais",
+        "demander si quelqu'un est à la maison pour réceptionner",
+        "prévenir d'un léger retard de livraison",
+        "confirmer que le colis a bien été livré chez le voisin"
+      ]
+    },
+    "administration": {
+      "statut_cdc": "A",
+      "expediteurs": ["commune", "service administratif", "arrondissement"],
+      "situations": [
+        "informer que le document demandé est prêt à être retiré",
+        "rappeler un rendez-vous pour déposer un dossier",
+        "signaler qu'une pièce manque dans le dossier déposé",
+        "confirmer la réception d'une demande administrative",
+        "annoncer les horaires d'ouverture du guichet pendant le Ramadan"
+      ]
+    },
+    "education": {
+      "statut_cdc": "A",
+      "expediteurs": ["école", "surveillant général", "professeur", "association des parents"],
+      "situations": [
+        "informer les parents de l'absence de leur enfant ce matin",
+        "annoncer un changement d'horaire des cours",
+        "inviter à la réunion parents-professeurs",
+        "rappeler une sortie scolaire et l'autorisation à signer",
+        "informer que les bulletins de notes sont disponibles"
+      ]
+    },
+    "sante": {
+      "statut_cdc": "A",
+      "expediteurs": ["cabinet médical", "clinique", "pharmacie", "laboratoire d'analyses"],
+      "situations": [
+        "confirmer le rendez-vous chez le médecin",
+        "rappeler de venir à jeun pour une prise de sang",
+        "informer que le médicament commandé est arrivé à la pharmacie",
+        "prévenir que les résultats d'analyses sont prêts",
+        "déplacer un rendez-vous à cause d'une absence du médecin"
+      ]
+    },
+    "reservations": {
+      "statut_cdc": "A",
+      "expediteurs": ["salon de coiffure", "hammam", "salle des fêtes", "garage"],
+      "situations": [
+        "confirmer un rendez-vous chez le coiffeur",
+        "rappeler la réservation au hammam demain",
+        "confirmer la réservation de la salle pour une fête",
+        "proposer un nouveau créneau après une annulation",
+        "confirmer le rendez-vous pour la vidange de la voiture"
+      ]
+    },
+    "e_commerce": {
+      "statut_cdc": "P",
+      "expediteurs": ["boutique en ligne", "vendeur sur une page de vente", "service client e-commerce"],
+      "situations": [
+        "confirmer une commande passée sur le site",
+        "informer que la commande est expédiée",
+        "confirmer la réception d'un article retourné",
+        "informer du remboursement d'un retour",
+        "répondre à une question du client sur la taille d'un article"
+      ]
+    },
+    "transport_mobilite": {
+      "statut_cdc": "P",
+      "expediteurs": ["compagnie de bus", "service de train", "chauffeur de taxi", "ami conducteur"],
+      "situations": [
+        "confirmer une réservation de billet de bus",
+        "informer d'un changement d'horaire du train",
+        "prévenir que le taxi est arrivé devant la porte",
+        "signaler des embouteillages et un retard",
+        "proposer de partager la voiture pour aller au travail"
+      ]
+    },
+    "tourisme_restauration": {
+      "statut_cdc": "P",
+      "expediteurs": ["restaurant", "riad", "agence de voyage", "café"],
+      "situations": [
+        "confirmer une réservation de table pour ce soir",
+        "confirmer la réservation d'une chambre au riad",
+        "envoyer le programme d'une excursion réservée",
+        "informer que la commande à emporter est prête",
+        "répondre à une demande sur le menu du jour"
+      ]
+    },
+    "emploi_assurance": {
+      "statut_cdc": "P",
+      "expediteurs": ["service des ressources humaines", "agence d'assurance", "entreprise"],
+      "situations": [
+        "convoquer à un entretien d'embauche",
+        "confirmer la date de début du contrat",
+        "rappeler de déposer les pièces pour le dossier d'assurance",
+        "informer que le remboursement d'assurance est validé",
+        "informer de l'arrivée de l'attestation de travail demandée"
+      ]
+    },
+    "immobilier_maintenance": {
+      "statut_cdc": "P",
+      "expediteurs": ["agent immobilier", "propriétaire", "plombier", "syndic de l'immeuble"],
+      "situations": [
+        "confirmer une visite d'appartement",
+        "prévenir de l'arrivée du plombier demain matin",
+        "rappeler le paiement du loyer du mois",
+        "annoncer des travaux dans l'immeuble",
+        "confirmer la réparation de l'ascenseur"
+      ]
+    },
+    "services_publics": {
+      "statut_cdc": "P",
+      "expediteurs": ["service de distribution d'eau", "service d'électricité", "service de collecte des déchets"],
+      "situations": [
+        "annoncer une coupure d'eau programmée dans le quartier",
+        "informer d'une coupure d'électricité pour maintenance",
+        "informer du retour du courant après une panne",
+        "rappeler le changement des horaires de collecte des déchets",
+        "confirmer l'intervention sur une fuite signalée"
+      ]
+    },
+    "evenements_sport_associations": {
+      "statut_cdc": "P",
+      "expediteurs": ["club de sport", "association du quartier", "entraîneur", "organisateur"],
+      "situations": [
+        "confirmer l'inscription au club de football",
+        "rappeler l'entraînement de ce soir",
+        "inviter à la réunion de l'association",
+        "envoyer le programme de la fête du quartier",
+        "annoncer l'annulation d'un match à cause de la pluie"
+      ]
+    },
+    "abonnements_loisirs": {
+      "statut_cdc": "P",
+      "expediteurs": ["salle de sport", "médiathèque", "club de loisirs", "cinéma"],
+      "situations": [
+        "rappeler le renouvellement de l'abonnement à la salle de sport",
+        "informer que le livre réservé est disponible à la médiathèque",
+        "confirmer l'inscription à un atelier de loisirs",
+        "informer l'abonné des nouveaux horaires de la salle",
+        "confirmer la réservation de places au cinéma"
+      ]
+    }
+  }
+}

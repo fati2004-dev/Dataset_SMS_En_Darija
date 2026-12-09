@@ -214,6 +214,10 @@ def export(cfg: dict) -> None:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config/generation.yaml", help="e.g. config/generation_arabe.yaml")
+    ap.add_argument("--version", help="override dataset_version (e.g. one output file per model)")
+    ap.add_argument("--model", help="write the REMAINING slots with this model (e.g. a local Ollama model); "
+                    "the plan stays frozen, each row records the model that really wrote it")
+    ap.add_argument("--fallback", help="override fallback_model; 'none' disables it")
     ap.add_argument("--plan-only", action="store_true")
     ap.add_argument("--export-only", action="store_true")
     ap.add_argument("--workers", type=int, default=1)
@@ -222,6 +226,8 @@ def main():
     a = ap.parse_args()
 
     cfg = load_yaml(a.config)
+    if a.version:
+        cfg["dataset_version"] = a.version
     if a.target:
         cfg["target"] = a.target
     if a.export_only:
@@ -250,6 +256,17 @@ def main():
         print(pd.DataFrame(plan)[["modele_prevu", "ecriture"]].value_counts().to_string())
         return
 
+    if a.fallback:
+        cfg["fallback_model"] = None if a.fallback.lower() == "none" else a.fallback
+    if a.model:  # reassign only what is not generated yet
+        done_ids = set()
+        acc_f = p(cfg["out_dir"]) / f"ham_{cfg['dataset_version']}.jsonl"
+        if acc_f.exists():
+            done_ids = {json.loads(l)["sms_id"] for l in open(acc_f, encoding="utf-8")}
+        for s_ in plan:
+            if s_["sms_id"] not in done_ids:
+                s_["modele_prevu"], s_["role"] = a.model, "generateur_principal"
+        plan = [s_ for s_ in plan if s_["sms_id"] not in done_ids] + [s_ for s_ in plan if s_["sms_id"] in done_ids]
     names = sorted({s["modele_prevu"] for s in plan} | ({cfg["fallback_model"]} if cfg.get("fallback_model") else set()))
     backends = {}
     for c in model_configs(names):

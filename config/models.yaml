@@ -74,6 +74,42 @@ models:
     family: gemma
     enabled: true
 
+  # ---------- Paid Gemini key: newer models (verified with a test call 2026-12-07) ---
+  - name: gemini-4-neon
+    backend: gemini
+    model: gemini-4-neon
+    provider: Google
+    family: gemini
+    enabled: true
+
+  - name: gemini-4-argon
+    backend: gemini
+    model: gemini-4-argon
+    provider: Google
+    family: gemini
+    enabled: true
+
+  - name: gemini-4-carbon
+    backend: gemini
+    model: gemini-4-carbon
+    provider: Google
+    family: gemini
+    enabled: true
+
+  - name: gemini-4-hydrogen
+    backend: gemini
+    model: gemini-4-hydrogen
+    provider: Google
+    family: gemini
+    enabled: true
+
+  - name: gemini-38-flash
+    backend: gemini
+    model: gemini-3.8-flash
+    provider: Google
+    family: gemini
+    enabled: true
+
   # ---------- Open-weight generalists (run locally with Ollama) -----------
   - name: qwen3-local
     backend: ollama
@@ -106,11 +142,11 @@ models:
     family: atlas
     enabled: false            # needs bigger PC (no GPU here)
 
-  # Atlas-Chat 27B (needs ~17 GB): ollama pull BLKWDS/atlas-chat:q4
+  # Atlas-Chat 27B (needs ~17 GB VRAM): ollama pull hf.co/mradermacher/Atlas-Chat-27B-GGUF:Q4_K_M
   - name: atlas-chat-27b-local
     backend: ollama
-    model: BLKWDS/atlas-chat:q4
-    provider: MBZUAI-Paris (Ollama, community quant)
+    model: hf.co/mradermacher/Atlas-Chat-27B-GGUF:Q4_K_M   # ~17 GB; verified on HF 2026-12-09
+    provider: MBZUAI-Paris (Ollama GGUF, mradermacher quant)
     family: atlas
     enabled: false
 

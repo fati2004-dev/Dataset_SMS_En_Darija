@@ -152,6 +152,26 @@ provider, date, temperature, top_p, seed, prompt version, attempt, `assistance_i
 
 ---
 
+## On a GPU machine: finish the 100 Darija SMS with Atlas-Chat (free, local)
+
+The 100-SMS batch (`config/generation_darija100.yaml`: 20 CDC families x 5 situations, Darija in Arabic script,
+prompt v3) was started with Gemini 4 Argon (37 SMS). Finish it locally with the Darija specialist:
+
+```bash
+git pull
+pip install -r requirements.txt
+nvidia-smi                                                        # check VRAM
+ollama pull hf.co/mradermacher/Atlas-Chat-27B-GGUF:Q4_K_M         # >= 20 GB VRAM (~17 GB download)
+ollama pull hf.co/QuantFactory/Atlas-Chat-9B-GGUF:Q4_K_M          # backup / smaller GPUs (~6 GB)
+python -m src.check_env --ping
+python -m src.generate_ham --config config/generation_darija100.yaml --model atlas-chat-27b-local --fallback atlas-chat-9b-local --workers 2
+```
+
+`--model` only reassigns the SMS not generated yet; every row keeps the model that really wrote it.
+With less than 20 GB of VRAM use `--model atlas-chat-9b-local --fallback none`.
+
+---
+
 ## How this mirrors the VISH-DARIJA-TTS paper
 
 | VISH-DARIJA-TTS (Data in Brief) | DARIJA SMS Bench (this repo) |
