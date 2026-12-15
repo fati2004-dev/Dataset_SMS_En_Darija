@@ -1,0 +1,27 @@
+# 100 HAM SMS in Moroccan Darija, Arabic script, written ONLY by Atlas-Chat 9B (Darija specialist, Ollama + GPU).
+# Same 100 situations as the other two files (20 CDC families x 5), same prompt, same seed -> comparable.
+# Run:  python -m src.generate_ham --config config/generation_darija100_atlas9b.yaml --workers 3
+# Output: data/generated/ham_darija100_atlas9b.json and .csv (English columns and values, SMS text in Darija)
+dataset_version: darija100_atlas9b
+language: en
+classe: HAM
+target: 100
+catalog_file: data/scenarios/ham_catalog_cdc20_en.json
+prompt_version: v4
+seed: 2026
+top_p: 0.95
+temperature_choices: [0.8, 0.9, 1.0]
+max_tokens: 1024
+max_retries: 3
+near_duplicate_threshold: 0.80
+max_share_per_model: 1.0           # one model writes all 100 in this file
+
+ecriture_split: {arabe: 1.0}       # exported as "arabic"
+longueur_split: {courte: 0.35, moyenne: 0.45, longue: 0.20}
+registre_split: {familier: 0.55, neutre: 0.30, formel: 0.15}
+
+roles:
+  - {model: atlas-chat-9b-local, role: generateur_principal, share: 1.0}
+fallback_model: null               # no backup: every SMS in this file comes from atlas-chat-9b-local
+
+out_dir: data/generated

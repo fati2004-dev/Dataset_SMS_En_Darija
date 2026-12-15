@@ -152,26 +152,31 @@ provider, date, temperature, top_p, seed, prompt version, attempt, `assistance_i
 
 ---
 
-## The 100 Darija SMS batch (v2): paid Gemini + Atlas-Chat on a GPU machine
+## 100 Darija SMS per model: Gemini 4 Argon, Atlas-Chat 27B, Atlas-Chat 9B
 
-`config/generation_darija100.yaml` makes 100 HAM SMS in Moroccan Darija (Arabic script) covering the
-20 CDC families x 5 situations (`data/scenarios/ham_catalog_cdc20_en.json`), with the English prompt
-`prompts/T1T2_v4.txt`. Models (40 % cap each): Gemini 4 Argon 40 % (paid API), Atlas-Chat 27B 40 % and
-Atlas-Chat 9B 20 % (local, Ollama + GPU); fallback Gemini 3.8 Flash. JSON and CSV come out with English
-columns and values (family, situation, sender, script, register, text...).
+Three separate batches of 100 HAM SMS in Moroccan Darija (Arabic script). They use the same 100 situations
+(20 CDC families x 5, `data/scenarios/ham_catalog_cdc20_en.json`), the same English prompt
+(`prompts/T1T2_v4.txt`) and the same seed, so the three files can be compared row by row (same `sms_id` number).
+Each file is written by one model only (no fallback). JSON and CSV have English columns and values.
+
+| Config | Model | Output |
+|---|---|---|
+| `config/generation_darija100_gemini.yaml` | Gemini 4 Argon (paid API) | `data/generated/ham_darija100_gemini.json` / `.csv` |
+| `config/generation_darija100_atlas27b.yaml` | Atlas-Chat 27B (Ollama, GPU) | `data/generated/ham_darija100_atlas27b.json` / `.csv` |
+| `config/generation_darija100_atlas9b.yaml` | Atlas-Chat 9B (Ollama, GPU) | `data/generated/ham_darija100_atlas9b.json` / `.csv` |
 
 ```bash
 git pull
-pip install -r requirements.txt
 ollama pull hf.co/mradermacher/Atlas-Chat-27B-GGUF:Q4_K_M         # ~16 GB
 ollama pull hf.co/QuantFactory/Atlas-Chat-9B-GGUF:Q4_K_M          # ~6 GB
 python -m src.check_env --ping
-python -m src.generate_ham --config config/generation_darija100.yaml --workers 3
+python -m src.generate_ham --config config/generation_darija100_gemini.yaml --workers 3
+python -m src.generate_ham --config config/generation_darija100_atlas27b.yaml --workers 2
+python -m src.generate_ham --config config/generation_darija100_atlas9b.yaml --workers 2
 ```
 
-Output: `data/generated/ham_darija100_v2.json` and `ham_darija100_v2.csv`. The run is resumable.
-`--model NAME` reassigns the SMS not generated yet to another model; `--fallback NAME|none` changes the backup.
-An earlier attempt (v1: 37 SMS, Gemini 4 Argon, French catalog, prompt v3) is kept as `ham_darija100_v1.*`.
+Each run is resumable: run the same command again to finish the SMS that failed.
+An earlier attempt (37 SMS, Gemini 4 Argon, French catalog, prompt v3) is kept as `ham_darija100_v1.*`.
 
 ---
 
