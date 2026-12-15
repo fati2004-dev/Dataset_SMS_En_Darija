@@ -1,0 +1,228 @@
+{
+  "class": "HAM",
+  "version": "cdc20_en_v1",
+  "note": "The 20 families of the specification (CDC, section 3), 5 HAM situations each = 100 situations. For HAM/SPAM families only solicited or expected messages (HAM) are listed, including legitimate commercial messages requested by the customer (CDC: avoid an artificially easy dataset). cdc_status: A = active scope, P = proposed extension (to be validated).",
+  "villes": ["Casablanca", "Rabat", "Marrakesh", "Fez", "Tangier", "Agadir", "Oujda", "El Jadida", "Meknes", "Kenitra", "Tetouan", "Safi"],
+  "familles": {
+    "personal": {
+      "cdc_status": "A",
+      "expediteurs": ["close friend", "roommate", "friendly colleague", "neighbour"],
+      "situations": [
+        "remind someone to take the keys before going out",
+        "arrange to give back a borrowed book",
+        "remind about a doctor's appointment tomorrow",
+        "ask someone to pick up a parcel on your behalf",
+        "organise the grocery shopping for the week"
+      ]
+    },
+    "family_friends": {
+      "cdc_status": "P",
+      "expediteurs": ["mother", "brother", "sister", "cousin", "childhood friend", "aunt"],
+      "situations": [
+        "invite to the Friday family meal at the parents' house",
+        "announce a visit this weekend",
+        "ask for news after a trip",
+        "set up a meeting at the café with friends",
+        "share good family news"
+      ]
+    },
+    "professional": {
+      "cdc_status": "A",
+      "expediteurs": ["team leader", "storekeeper", "colleague", "regular supplier"],
+      "situations": [
+        "say that the goods have arrived at the warehouse",
+        "ask whether the truck is available tomorrow",
+        "agree on a delivery time with a business customer",
+        "report that a machine is repaired and available",
+        "confirm Monday's team meeting"
+      ]
+    },
+    "banking": {
+      "cdc_status": "A",
+      "expediteurs": ["bank", "bank branch"],
+      "situations": [
+        "notify that the salary has been paid into the account",
+        "confirm a received transfer, with no link and no request for information",
+        "say that the new card can be collected at the branch",
+        "remind about the appointment with the adviser at the branch",
+        "announce that the branch is closed on a public holiday"
+      ]
+    },
+    "telecom_service": {
+      "cdc_status": "A",
+      "expediteurs": ["mobile operator", "internet customer service"],
+      "situations": [
+        "say that this month's bill is available",
+        "remind about the bill payment deadline",
+        "confirm a top-up of the plan",
+        "announce internet network maintenance tonight",
+        "confirm the technician's appointment for the fibre installation"
+      ]
+    },
+    "telecom_offers": {
+      "cdc_status": "A",
+      "expediteurs": ["mobile operator", "shop adviser"],
+      "situations": [
+        "send the details of an internet offer the customer asked about in the shop",
+        "confirm the activation of a data pass requested by the customer",
+        "answer a customer's question about unlimited plans",
+        "confirm the plan change requested by the customer",
+        "tell a registered customer that the offer they were waiting for is available"
+      ]
+    },
+    "retail": {
+      "cdc_status": "A",
+      "expediteurs": ["home appliance store", "clothing shop", "neighbourhood grocery", "bookshop"],
+      "situations": [
+        "tell the customer that the reserved product is back in stock",
+        "confirm an item reservation in the shop",
+        "tell a loyalty-card member about a discount they asked for",
+        "say that a clothing alteration is ready",
+        "answer a customer's question about opening hours"
+      ]
+    },
+    "delivery": {
+      "cdc_status": "A",
+      "expediteurs": ["delivery driver", "delivery service", "pickup point"],
+      "situations": [
+        "announce the driver's visit this afternoon",
+        "say that the parcel is available at the pickup point",
+        "ask whether someone is home to receive the parcel",
+        "warn about a slight delivery delay",
+        "confirm that the parcel was left with the neighbour"
+      ]
+    },
+    "administration": {
+      "cdc_status": "A",
+      "expediteurs": ["municipality", "administrative office", "district office"],
+      "situations": [
+        "say that the requested document is ready to be collected",
+        "remind about an appointment to submit a file",
+        "report that a document is missing from the submitted file",
+        "confirm receipt of an administrative request",
+        "announce the counter's opening hours during Ramadan"
+      ]
+    },
+    "education": {
+      "cdc_status": "A",
+      "expediteurs": ["school", "head supervisor", "teacher", "parents' association"],
+      "situations": [
+        "tell the parents that their child was absent this morning",
+        "announce a change in the class timetable",
+        "invite to the parent-teacher meeting",
+        "remind about a school trip and the permission form to sign",
+        "say that the report cards are available"
+      ]
+    },
+    "health": {
+      "cdc_status": "A",
+      "expediteurs": ["doctor's office", "clinic", "pharmacy", "medical laboratory"],
+      "situations": [
+        "confirm the doctor's appointment",
+        "remind to come fasting for a blood test",
+        "say that the ordered medicine has arrived at the pharmacy",
+        "say that the test results are ready",
+        "move an appointment because the doctor is away"
+      ]
+    },
+    "reservations": {
+      "cdc_status": "A",
+      "expediteurs": ["hair salon", "hammam", "party hall", "garage"],
+      "situations": [
+        "confirm a hairdresser appointment",
+        "remind about the hammam booking tomorrow",
+        "confirm the booking of the hall for a party",
+        "offer a new time slot after a cancellation",
+        "confirm the appointment for the car oil change"
+      ]
+    },
+    "e_commerce": {
+      "cdc_status": "P",
+      "expediteurs": ["online shop", "seller on a sales page", "e-commerce customer service"],
+      "situations": [
+        "confirm an order placed on the website",
+        "say that the order has been shipped",
+        "confirm receipt of a returned item",
+        "announce the refund for a return",
+        "answer a customer's question about an item's size"
+      ]
+    },
+    "transport_mobility": {
+      "cdc_status": "P",
+      "expediteurs": ["bus company", "train service", "taxi driver", "friend who drives"],
+      "situations": [
+        "confirm a bus ticket booking",
+        "announce a change in the train timetable",
+        "say that the taxi has arrived at the door",
+        "report traffic jams and a delay",
+        "offer to share the car to go to work"
+      ]
+    },
+    "tourism_restaurants": {
+      "cdc_status": "P",
+      "expediteurs": ["restaurant", "riad", "travel agency", "café"],
+      "situations": [
+        "confirm a table booking for tonight",
+        "confirm a room booking at the riad",
+        "send the programme of a booked excursion",
+        "say that the takeaway order is ready",
+        "answer a question about the menu of the day"
+      ]
+    },
+    "employment_insurance": {
+      "cdc_status": "P",
+      "expediteurs": ["human resources department", "insurance agency", "company"],
+      "situations": [
+        "invite to a job interview",
+        "confirm the start date of the contract",
+        "remind to submit the documents for the insurance file",
+        "say that the insurance reimbursement is approved",
+        "say that the requested employment certificate has arrived"
+      ]
+    },
+    "real_estate_maintenance": {
+      "cdc_status": "P",
+      "expediteurs": ["estate agent", "landlord", "plumber", "building manager"],
+      "situations": [
+        "confirm a flat viewing",
+        "warn that the plumber will come tomorrow morning",
+        "remind about this month's rent payment",
+        "announce works in the building",
+        "confirm that the lift has been repaired"
+      ]
+    },
+    "public_services": {
+      "cdc_status": "P",
+      "expediteurs": ["water utility", "electricity utility", "waste collection service"],
+      "situations": [
+        "announce a scheduled water cut in the neighbourhood",
+        "announce a power cut for maintenance",
+        "say that power is back after an outage",
+        "remind about the new waste collection times",
+        "confirm the repair of a reported leak"
+      ]
+    },
+    "events_sports_associations": {
+      "cdc_status": "P",
+      "expediteurs": ["sports club", "neighbourhood association", "coach", "organiser"],
+      "situations": [
+        "confirm registration at the football club",
+        "remind about tonight's training",
+        "invite to the association's meeting",
+        "send the programme of the neighbourhood festival",
+        "announce that a match is cancelled because of rain"
+      ]
+    },
+    "subscriptions_leisure": {
+      "cdc_status": "P",
+      "expediteurs": ["gym", "public library", "leisure club", "cinema"],
+      "situations": [
+        "remind about renewing the gym membership",
+        "say that the reserved book is available at the library",
+        "confirm registration for a leisure workshop",
+        "tell a member about the gym's new opening hours",
+        "confirm a cinema seat booking"
+      ]
+    }
+  }
+}

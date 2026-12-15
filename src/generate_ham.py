@@ -29,6 +29,43 @@ from .backends import make_backend
 from .common import extract_json, fill, load_json, load_prompt, load_yaml, model_configs, now_iso, p
 from .metrics import char_shingles, conformity_issues, darija_score, detect_script, jaccard, length_ok
 
+# English output (config: language: en). Internal values stay as before; they are translated
+# in the prompt and in the exported JSON / CSV.
+EN_VALUES = {
+    "ecriture": {"arabe": "arabic", "arabizi": "arabizi", "mixte": "mixed"},
+    "registre": {"familier": "informal", "neutre": "neutral", "formel": "formal"},
+    "longueur": {"courte": "short", "moyenne": "medium", "longue": "long"},
+    "role": {"generateur_principal": "main_generator", "generateur_secondaire": "secondary_generator", "secours": "fallback"},
+    "statut_revue": {"a_relire": "to_review"},
+}
+EN_COLUMNS = {
+    "sms_id": "sms_id", "scenario_id": "scenario_id", "famille": "family", "situation": "situation",
+    "expediteur": "sender", "ville": "city", "ecriture": "script", "registre": "register",
+    "classe_prevue": "intended_class", "longueur_demandee": "requested_length", "texte_original": "text",
+    "remarque_modele": "model_note", "modele": "model", "version": "model_version", "fournisseur": "provider",
+    "role": "role", "date_generation": "generated_at", "temperature": "temperature", "top_p": "top_p", "seed": "seed",
+    "params_effectifs": "effective_params", "prompt_version": "prompt_version", "tentative": "attempt",
+    "assistance_ia": "ai_assisted", "cout_usd": "cost_usd", "latence_s": "latency_s",
+    "ecriture_detectee": "detected_script", "taux_darija_auto": "darija_score_auto",
+    "darija_verdict_auto": "darija_verdict_auto", "longueur": "length_chars", "longueur_ok": "length_ok",
+    "statut_revue": "review_status", "note_naturalite": "naturalness_score", "note_coherence": "coherence_score",
+    "note_orthographe": "spelling_score", "note_registre": "register_score", "decision": "decision",
+    "correction": "correction", "justification": "justification", "relecteur_id": "reviewer_id",
+}
+
+
+def to_english(rec: dict) -> dict:
+    r = dict(rec)
+    for field, m in EN_VALUES.items():
+        if r.get(field) in m:
+            r[field] = m[r[field]]
+    if r.get("longueur_demandee") in EN_VALUES["longueur"]:
+        r["longueur_demandee"] = EN_VALUES["longueur"][r["longueur_demandee"]]
+    if r.get("ecriture_detectee") in EN_VALUES["ecriture"]:
+        r["ecriture_detectee"] = EN_VALUES["ecriture"][r["ecriture_detectee"]]
+    return {EN_COLUMNS.get(k, k): v for k, v in r.items()}
+
+
 REVIEW_FIELDS = ["note_naturalite", "note_coherence", "note_orthographe", "note_registre",
                  "decision", "correction", "justification", "relecteur_id"]
 
@@ -101,6 +138,14 @@ class Generator:
                 self.shingles.setdefault(r["famille"], []).append(char_shingles(r["texte_original"]))
 
     def prompt_for(self, s: dict) -> str:
+        if self.cfg.get("language") == "en":
+            return fill(self.template, {
+                "famille": s["famille"], "situation": s["situation"], "classe": "HAM",
+                "contexte": f"sender: {s['expediteur']}; city: {s['ville']}",
+                "consentement": "not applicable (message expected by the recipient)",
+                "registre": EN_VALUES["registre"][s["registre"]], "ecriture": EN_VALUES["ecriture"][s["ecriture"]],
+                "longueur": EN_VALUES["longueur"][s["longueur"]],
+            })
         return fill(self.template, {
             "famille": s["famille"], "situation": s["situation"], "classe": "HAM",
             "contexte": f"expéditeur : {s['expediteur']} ; ville : {s['ville']}",
@@ -140,7 +185,7 @@ class Generator:
             temp = min(1.0, s["temperature"] + 0.05 * t)
             r = be.generate(prompt, temp, self.cfg["top_p"], seed, self.cfg["max_tokens"])
             obj, parsed = extract_json(r.text)
-            text = str((obj or {}).get("texte", "")).strip() if parsed else ""
+            text = str((obj or {}).get("text", (obj or {}).get("texte", ""))).strip() if parsed else ""
             ok, reason, info = self.check(text, s) if parsed else (False, f"json invalide {r.error or ''}".strip(), {})
             if ok:
                 with self.lock:  # re-check + register atomically
@@ -155,7 +200,7 @@ class Generator:
                     "classe_prevue": "HAM",
                     "longueur_demandee": s["longueur"],
                     "texte_original": text,
-                    "remarque_modele": (obj or {}).get("remarque", ""),
+                    "remarque_modele": (obj or {}).get("note", (obj or {}).get("remarque", "")),
                     "modele": name,
                     "version": be.version_cached,
                     "fournisseur": be.cfg.get("provider", ""),
@@ -199,12 +244,20 @@ def export(cfg: dict) -> None:
     if not src.exists():
         raise SystemExit("Nothing generated yet.")
     recs = sorted((json.loads(l) for l in open(src, encoding="utf-8")), key=lambda r: r["sms_id"])
+    en = cfg.get("language") == "en"
+    if en:
+        recs = [to_english(r) for r in recs]
+    script_col, model_col = ("script", "model") if en else ("ecriture", "modele")
     (out / f"ham_{v}.json").write_text(json.dumps(recs, ensure_ascii=False, indent=2), encoding="utf-8")
     df = pd.DataFrame(recs)
     df.to_csv(out / f"ham_{v}.csv", index=False, encoding="utf-8-sig", quoting=csv.QUOTE_NONNUMERIC)
-    print(f"\nExported {len(recs)} SMS -> {out.relative_to(p('.'))}/ham_{v}.json and .csv")
-    print(df["ecriture"].value_counts().to_string(), "\n")
-    shares = df["modele"].value_counts(normalize=True).round(3)
+    try:
+        shown = out.relative_to(p("."))
+    except ValueError:
+        shown = out
+    print(f"\nExported {len(recs)} SMS -> {shown}/ham_{v}.json and .csv")
+    print(df[script_col].value_counts().to_string(), "\n")
+    shares = df[model_col].value_counts(normalize=True).round(3)
     print(shares.to_string())
     over = shares[shares > cfg["max_share_per_model"]]
     if len(over):

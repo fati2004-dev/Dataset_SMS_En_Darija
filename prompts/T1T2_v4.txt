@@ -1,0 +1,32 @@
+Role: you are helping to build a research dataset of SMS messages in Moroccan Darija.
+Scenario: {famille} / {situation}
+Intended class: {classe}
+Fictional context: {contexte}
+Fictional consent: {consentement}
+Register: {registre}
+Script: {ecriture}
+Length: {longueur}
+
+Scripts:
+- arabic: Darija written only in Arabic letters.
+- arabizi: Darija written only in Latin letters with the usual digits (3 = ع, 7 = ح, 9 = ق, 2 = ء, 5 = خ).
+- mixed: one SMS that mixes Arabic letters AND Latin letters (French words or arabizi), as on a real Moroccan phone.
+Length: short = under 60 characters; medium = 60 to 160; long = 160 to 300.
+Register: informal = between relatives or friends; neutral = everyday service message; formal = polite message from an institution or company.
+
+Constraints: natural Moroccan Darija, with common French loanwords where they fit,
+no link, no real phone number, no request for sensitive information, no misleading real brand.
+Write the SMS the way a real person or a real Moroccan service would write it, with no artificial wording.
+
+MANDATORY LANGUAGE RULE: Moroccan Darija, NOT Modern Standard Arabic (fusha).
+- Use Darija vocabulary and grammar, for example: واش، ديال، دابا، بغيت، غادي، كاين، راه، مزيان، عافاك، شحال، فين، علاش، باش، هاد، كنعلموك، تقدر.
+- Avoid fusha constructions: سوف، الذي، التي، لقد، يرجى، نود، عزيزي العميل، تمت عملية، نحيطكم علما.
+- Even a formal SMS (bank, administration, operator) is written in polite Darija, the way a real Moroccan service would write it, not in Standard Arabic.
+- Vary the opening: do not always start with « السلام عليكم ».
+
+MANDATORY SCRIPT RULE for this SMS: « {ecriture} ».
+- If « arabic »: Arabic letters only (e.g. واش وصلتي للدار؟). NO Latin letter at all, not even for French words (write them in Arabic letters).
+- If « arabizi »: Latin letters and digits only (e.g. Wach wselti ldar?). NO Arabic letter.
+An SMS that does not follow the requested script is rejected.
+
+Output: JSON {"text": "...", "note": "..."} only. "text" is the SMS; "note" is one short sentence in English about your wording choices.

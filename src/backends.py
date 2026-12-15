@@ -59,6 +59,8 @@ class Backend:
             except Exception as e:  # network / rate limit: back off and retry
                 last = f"{type(e).__name__}: {e}"
                 msg = str(e)
+                if "402" in msg or "depleted" in msg.lower() or "subscription" in msg.lower():
+                    break   # no credit / no subscription: retrying cannot help, fail fast (the fallback model takes over)
                 if "429" in msg or "RESOURCE_EXHAUSTED" in msg or "rate" in msg.lower():
                     time.sleep(30 * (attempt + 1))   # free-tier per-minute quota: wait it out
                 else:

@@ -1,0 +1,101 @@
+﻿sms_id,scenario_id,famille,situation,expediteur,ville,ecriture,longueur,registre,modele_prevu,role,temperature,seed
+HAM-darija100_v2-00001,delivery-04,delivery,warn about a slight delivery delay,pickup point,Rabat,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.8,20260
+HAM-darija100_v2-00002,family_friends-02,family_friends,announce a visit this weekend,brother,Safi,arabe,longue,familier,atlas-chat-27b-local,generateur_principal,0.9,20261
+HAM-darija100_v2-00003,employment_insurance-03,employment_insurance,remind to submit the documents for the insurance file,insurance agency,Meknes,arabe,moyenne,formel,atlas-chat-27b-local,generateur_principal,0.9,20262
+HAM-darija100_v2-00004,transport_mobility-05,transport_mobility,offer to share the car to go to work,taxi driver,Casablanca,arabe,courte,formel,gemini-4-argon,generateur_principal,1.0,20263
+HAM-darija100_v2-00005,personal-03,personal,remind about a doctor's appointment tomorrow,roommate,Marrakesh,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.9,20264
+HAM-darija100_v2-00006,administration-03,administration,report that a document is missing from the submitted file,administrative office,Meknes,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.9,20265
+HAM-darija100_v2-00007,events_sports_associations-03,events_sports_associations,invite to the association's meeting,coach,Marrakesh,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.9,20266
+HAM-darija100_v2-00008,telecom_service-02,telecom_service,remind about the bill payment deadline,mobile operator,Safi,arabe,moyenne,familier,atlas-chat-9b-local,generateur_secondaire,1.0,20267
+HAM-darija100_v2-00009,family_friends-04,family_friends,set up a meeting at the café with friends,mother,Kenitra,arabe,moyenne,neutre,atlas-chat-9b-local,generateur_secondaire,1.0,20268
+HAM-darija100_v2-00010,e_commerce-04,e_commerce,announce the refund for a return,seller on a sales page,Oujda,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20269
+HAM-darija100_v2-00011,events_sports_associations-04,events_sports_associations,send the programme of the neighbourhood festival,neighbourhood association,Safi,arabe,longue,familier,gemini-4-argon,generateur_principal,1.0,20270
+HAM-darija100_v2-00012,real_estate_maintenance-01,real_estate_maintenance,confirm a flat viewing,estate agent,Marrakesh,arabe,moyenne,neutre,atlas-chat-27b-local,generateur_principal,0.9,20271
+HAM-darija100_v2-00013,telecom_service-03,telecom_service,confirm a top-up of the plan,mobile operator,Marrakesh,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20272
+HAM-darija100_v2-00014,telecom_service-01,telecom_service,say that this month's bill is available,mobile operator,Meknes,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20273
+HAM-darija100_v2-00015,events_sports_associations-02,events_sports_associations,remind about tonight's training,sports club,Agadir,arabe,longue,formel,atlas-chat-27b-local,generateur_principal,0.8,20274
+HAM-darija100_v2-00016,banking-03,banking,say that the new card can be collected at the branch,bank branch,Tangier,arabe,longue,neutre,gemini-4-argon,generateur_principal,0.8,20275
+HAM-darija100_v2-00017,education-03,education,invite to the parent-teacher meeting,head supervisor,Kenitra,arabe,moyenne,neutre,atlas-chat-9b-local,generateur_secondaire,1.0,20276
+HAM-darija100_v2-00018,subscriptions_leisure-05,subscriptions_leisure,confirm a cinema seat booking,public library,Marrakesh,arabe,longue,familier,atlas-chat-27b-local,generateur_principal,0.8,20277
+HAM-darija100_v2-00019,events_sports_associations-05,events_sports_associations,announce that a match is cancelled because of rain,coach,El Jadida,arabe,longue,familier,atlas-chat-27b-local,generateur_principal,0.8,20278
+HAM-darija100_v2-00020,health-02,health,remind to come fasting for a blood test,doctor's office,Oujda,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20279
+HAM-darija100_v2-00021,personal-04,personal,ask someone to pick up a parcel on your behalf,friendly colleague,Tetouan,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.8,20280
+HAM-darija100_v2-00022,education-02,education,announce a change in the class timetable,teacher,El Jadida,arabe,courte,familier,gemini-4-argon,generateur_principal,0.9,20281
+HAM-darija100_v2-00023,events_sports_associations-01,events_sports_associations,confirm registration at the football club,sports club,Meknes,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,1.0,20282
+HAM-darija100_v2-00024,personal-05,personal,organise the grocery shopping for the week,roommate,Agadir,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20283
+HAM-darija100_v2-00025,telecom_service-05,telecom_service,confirm the technician's appointment for the fibre installation,internet customer service,Kenitra,arabe,courte,familier,atlas-chat-9b-local,generateur_secondaire,0.9,20284
+HAM-darija100_v2-00026,delivery-05,delivery,confirm that the parcel was left with the neighbour,delivery driver,Rabat,arabe,longue,familier,atlas-chat-27b-local,generateur_principal,0.8,20285
+HAM-darija100_v2-00027,reservations-05,reservations,confirm the appointment for the car oil change,garage,Tangier,arabe,moyenne,familier,atlas-chat-9b-local,generateur_secondaire,0.9,20286
+HAM-darija100_v2-00028,subscriptions_leisure-01,subscriptions_leisure,remind about renewing the gym membership,public library,Marrakesh,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,0.9,20287
+HAM-darija100_v2-00029,reservations-01,reservations,confirm a hairdresser appointment,garage,Meknes,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,1.0,20288
+HAM-darija100_v2-00030,health-03,health,say that the ordered medicine has arrived at the pharmacy,pharmacy,Agadir,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20289
+HAM-darija100_v2-00031,e_commerce-02,e_commerce,say that the order has been shipped,e-commerce customer service,El Jadida,arabe,courte,neutre,atlas-chat-27b-local,generateur_principal,0.9,20290
+HAM-darija100_v2-00032,real_estate_maintenance-04,real_estate_maintenance,announce works in the building,plumber,Marrakesh,arabe,courte,formel,gemini-4-argon,generateur_principal,0.8,20291
+HAM-darija100_v2-00033,tourism_restaurants-03,tourism_restaurants,send the programme of a booked excursion,café,Fez,arabe,courte,familier,gemini-4-argon,generateur_principal,1.0,20292
+HAM-darija100_v2-00034,banking-02,banking,"confirm a received transfer, with no link and no request for information",bank branch,Agadir,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20293
+HAM-darija100_v2-00035,retail-04,retail,say that a clothing alteration is ready,bookshop,Fez,arabe,courte,formel,atlas-chat-27b-local,generateur_principal,0.8,20294
+HAM-darija100_v2-00036,subscriptions_leisure-03,subscriptions_leisure,confirm registration for a leisure workshop,cinema,Safi,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20295
+HAM-darija100_v2-00037,public_services-04,public_services,remind about the new waste collection times,waste collection service,Safi,arabe,moyenne,formel,atlas-chat-27b-local,generateur_principal,0.8,20296
+HAM-darija100_v2-00038,public_services-03,public_services,say that power is back after an outage,electricity utility,Tangier,arabe,courte,neutre,atlas-chat-27b-local,generateur_principal,0.9,20297
+HAM-darija100_v2-00039,education-05,education,say that the report cards are available,school,Agadir,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,0.9,20298
+HAM-darija100_v2-00040,family_friends-03,family_friends,ask for news after a trip,cousin,Tangier,arabe,courte,familier,gemini-4-argon,generateur_principal,0.8,20299
+HAM-darija100_v2-00041,retail-02,retail,confirm an item reservation in the shop,neighbourhood grocery,Fez,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20300
+HAM-darija100_v2-00042,tourism_restaurants-05,tourism_restaurants,answer a question about the menu of the day,riad,Meknes,arabe,longue,neutre,atlas-chat-9b-local,generateur_secondaire,0.8,20301
+HAM-darija100_v2-00043,delivery-03,delivery,ask whether someone is home to receive the parcel,delivery service,Tangier,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,1.0,20302
+HAM-darija100_v2-00044,telecom_offers-01,telecom_offers,send the details of an internet offer the customer asked about in the shop,shop adviser,Tetouan,arabe,moyenne,neutre,atlas-chat-9b-local,generateur_secondaire,0.9,20303
+HAM-darija100_v2-00045,family_friends-01,family_friends,invite to the Friday family meal at the parents' house,cousin,Casablanca,arabe,moyenne,familier,atlas-chat-9b-local,generateur_secondaire,1.0,20304
+HAM-darija100_v2-00046,telecom_offers-03,telecom_offers,answer a customer's question about unlimited plans,shop adviser,Tetouan,arabe,longue,familier,gemini-4-argon,generateur_principal,0.9,20305
+HAM-darija100_v2-00047,reservations-04,reservations,offer a new time slot after a cancellation,party hall,Rabat,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20306
+HAM-darija100_v2-00048,transport_mobility-03,transport_mobility,say that the taxi has arrived at the door,friend who drives,Tetouan,arabe,longue,formel,atlas-chat-9b-local,generateur_secondaire,1.0,20307
+HAM-darija100_v2-00049,telecom_service-04,telecom_service,announce internet network maintenance tonight,mobile operator,Oujda,arabe,longue,familier,atlas-chat-27b-local,generateur_principal,0.9,20308
+HAM-darija100_v2-00050,public_services-05,public_services,confirm the repair of a reported leak,waste collection service,Agadir,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.8,20309
+HAM-darija100_v2-00051,public_services-01,public_services,announce a scheduled water cut in the neighbourhood,electricity utility,Safi,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.8,20310
+HAM-darija100_v2-00052,banking-05,banking,announce that the branch is closed on a public holiday,bank,Tangier,arabe,courte,familier,atlas-chat-9b-local,generateur_secondaire,1.0,20311
+HAM-darija100_v2-00053,real_estate_maintenance-02,real_estate_maintenance,warn that the plumber will come tomorrow morning,plumber,Marrakesh,arabe,longue,familier,gemini-4-argon,generateur_principal,0.9,20312
+HAM-darija100_v2-00054,health-05,health,move an appointment because the doctor is away,medical laboratory,El Jadida,arabe,courte,neutre,atlas-chat-27b-local,generateur_principal,0.9,20313
+HAM-darija100_v2-00055,transport_mobility-04,transport_mobility,report traffic jams and a delay,taxi driver,Casablanca,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20314
+HAM-darija100_v2-00056,administration-02,administration,remind about an appointment to submit a file,municipality,Tetouan,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.8,20315
+HAM-darija100_v2-00057,real_estate_maintenance-05,real_estate_maintenance,confirm that the lift has been repaired,plumber,Agadir,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,0.8,20316
+HAM-darija100_v2-00058,transport_mobility-02,transport_mobility,announce a change in the train timetable,train service,El Jadida,arabe,longue,neutre,atlas-chat-9b-local,generateur_secondaire,1.0,20317
+HAM-darija100_v2-00059,telecom_offers-05,telecom_offers,tell a registered customer that the offer they were waiting for is available,shop adviser,Kenitra,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20318
+HAM-darija100_v2-00060,e_commerce-01,e_commerce,confirm an order placed on the website,seller on a sales page,Rabat,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,1.0,20319
+HAM-darija100_v2-00061,banking-04,banking,remind about the appointment with the adviser at the branch,bank,Meknes,arabe,courte,neutre,atlas-chat-9b-local,generateur_secondaire,0.8,20320
+HAM-darija100_v2-00062,retail-05,retail,answer a customer's question about opening hours,home appliance store,Marrakesh,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.9,20321
+HAM-darija100_v2-00063,delivery-01,delivery,announce the driver's visit this afternoon,delivery driver,El Jadida,arabe,longue,neutre,atlas-chat-27b-local,generateur_principal,0.8,20322
+HAM-darija100_v2-00064,professional-02,professional,ask whether the truck is available tomorrow,storekeeper,Safi,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.9,20323
+HAM-darija100_v2-00065,administration-04,administration,confirm receipt of an administrative request,municipality,Kenitra,arabe,courte,formel,atlas-chat-9b-local,generateur_secondaire,0.9,20324
+HAM-darija100_v2-00066,family_friends-05,family_friends,share good family news,aunt,Meknes,arabe,moyenne,formel,atlas-chat-27b-local,generateur_principal,1.0,20325
+HAM-darija100_v2-00067,subscriptions_leisure-02,subscriptions_leisure,say that the reserved book is available at the library,public library,Rabat,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.8,20326
+HAM-darija100_v2-00068,education-04,education,remind about a school trip and the permission form to sign,teacher,Oujda,arabe,longue,familier,gemini-4-argon,generateur_principal,0.8,20327
+HAM-darija100_v2-00069,education-01,education,tell the parents that their child was absent this morning,head supervisor,Meknes,arabe,courte,formel,gemini-4-argon,generateur_principal,1.0,20328
+HAM-darija100_v2-00070,administration-05,administration,announce the counter's opening hours during Ramadan,district office,Fez,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.9,20329
+HAM-darija100_v2-00071,retail-03,retail,tell a loyalty-card member about a discount they asked for,neighbourhood grocery,Agadir,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.9,20330
+HAM-darija100_v2-00072,health-01,health,confirm the doctor's appointment,pharmacy,Kenitra,arabe,courte,neutre,gemini-4-argon,generateur_principal,0.9,20331
+HAM-darija100_v2-00073,telecom_offers-02,telecom_offers,confirm the activation of a data pass requested by the customer,shop adviser,El Jadida,arabe,courte,familier,atlas-chat-9b-local,generateur_secondaire,0.9,20332
+HAM-darija100_v2-00074,subscriptions_leisure-04,subscriptions_leisure,tell a member about the gym's new opening hours,leisure club,Casablanca,arabe,courte,formel,atlas-chat-27b-local,generateur_principal,1.0,20333
+HAM-darija100_v2-00075,public_services-02,public_services,announce a power cut for maintenance,electricity utility,Marrakesh,arabe,moyenne,familier,atlas-chat-9b-local,generateur_secondaire,0.8,20334
+HAM-darija100_v2-00076,personal-02,personal,arrange to give back a borrowed book,neighbour,Agadir,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.9,20335
+HAM-darija100_v2-00077,reservations-03,reservations,confirm the booking of the hall for a party,garage,Fez,arabe,courte,familier,atlas-chat-27b-local,generateur_principal,0.9,20336
+HAM-darija100_v2-00078,professional-03,professional,agree on a delivery time with a business customer,colleague,Meknes,arabe,courte,familier,gemini-4-argon,generateur_principal,1.0,20337
+HAM-darija100_v2-00079,delivery-02,delivery,say that the parcel is available at the pickup point,delivery service,Tangier,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,0.8,20338
+HAM-darija100_v2-00080,professional-05,professional,confirm Monday's team meeting,team leader,Oujda,arabe,moyenne,familier,gemini-4-argon,generateur_principal,0.8,20339
+HAM-darija100_v2-00081,professional-01,professional,say that the goods have arrived at the warehouse,colleague,El Jadida,arabe,moyenne,familier,gemini-4-argon,generateur_principal,1.0,20340
+HAM-darija100_v2-00082,employment_insurance-04,employment_insurance,say that the insurance reimbursement is approved,human resources department,Meknes,arabe,longue,neutre,atlas-chat-27b-local,generateur_principal,1.0,20341
+HAM-darija100_v2-00083,personal-01,personal,remind someone to take the keys before going out,friendly colleague,El Jadida,arabe,moyenne,formel,atlas-chat-27b-local,generateur_principal,0.9,20342
+HAM-darija100_v2-00084,retail-01,retail,tell the customer that the reserved product is back in stock,neighbourhood grocery,Agadir,arabe,courte,neutre,atlas-chat-9b-local,generateur_secondaire,0.8,20343
+HAM-darija100_v2-00085,reservations-02,reservations,remind about the hammam booking tomorrow,hair salon,Meknes,arabe,moyenne,neutre,atlas-chat-9b-local,generateur_secondaire,0.8,20344
+HAM-darija100_v2-00086,employment_insurance-01,employment_insurance,invite to a job interview,insurance agency,Meknes,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,1.0,20345
+HAM-darija100_v2-00087,e_commerce-03,e_commerce,confirm receipt of a returned item,seller on a sales page,Tetouan,arabe,courte,familier,gemini-4-argon,generateur_principal,0.8,20346
+HAM-darija100_v2-00088,tourism_restaurants-01,tourism_restaurants,confirm a table booking for tonight,riad,Casablanca,arabe,courte,familier,atlas-chat-9b-local,generateur_secondaire,0.9,20347
+HAM-darija100_v2-00089,tourism_restaurants-04,tourism_restaurants,say that the takeaway order is ready,riad,Fez,arabe,moyenne,formel,gemini-4-argon,generateur_principal,0.9,20348
+HAM-darija100_v2-00090,health-04,health,say that the test results are ready,clinic,Meknes,arabe,moyenne,familier,atlas-chat-9b-local,generateur_secondaire,0.8,20349
+HAM-darija100_v2-00091,tourism_restaurants-02,tourism_restaurants,confirm a room booking at the riad,travel agency,Safi,arabe,moyenne,familier,atlas-chat-9b-local,generateur_secondaire,0.9,20350
+HAM-darija100_v2-00092,employment_insurance-05,employment_insurance,say that the requested employment certificate has arrived,human resources department,Meknes,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20351
+HAM-darija100_v2-00093,employment_insurance-02,employment_insurance,confirm the start date of the contract,insurance agency,Agadir,arabe,courte,formel,atlas-chat-27b-local,generateur_principal,1.0,20352
+HAM-darija100_v2-00094,telecom_offers-04,telecom_offers,confirm the plan change requested by the customer,shop adviser,Meknes,arabe,longue,familier,atlas-chat-27b-local,generateur_principal,1.0,20353
+HAM-darija100_v2-00095,professional-04,professional,report that a machine is repaired and available,storekeeper,Marrakesh,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,1.0,20354
+HAM-darija100_v2-00096,real_estate_maintenance-03,real_estate_maintenance,remind about this month's rent payment,landlord,Safi,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,0.8,20355
+HAM-darija100_v2-00097,transport_mobility-01,transport_mobility,confirm a bus ticket booking,train service,Tetouan,arabe,longue,neutre,gemini-4-argon,generateur_principal,1.0,20356
+HAM-darija100_v2-00098,e_commerce-05,e_commerce,answer a customer's question about an item's size,online shop,Tetouan,arabe,moyenne,formel,atlas-chat-27b-local,generateur_principal,0.8,20357
+HAM-darija100_v2-00099,administration-01,administration,say that the requested document is ready to be collected,administrative office,Tangier,arabe,moyenne,familier,atlas-chat-27b-local,generateur_principal,0.8,20358
+HAM-darija100_v2-00100,banking-01,banking,notify that the salary has been paid into the account,bank,Tangier,arabe,moyenne,neutre,gemini-4-argon,generateur_principal,1.0,20359

@@ -19,7 +19,7 @@ models:
     model: claude-sonnet-5-5          # pinned ID; check console.anthropic.com
     provider: Anthropic
     family: claude
-    enabled: false            # no ANTHROPIC_API_KEY yet
+    enabled: false
     price_in_per_mtok: null           # fill from provider pricing page if you want cost_usd
     price_out_per_mtok: null
 
@@ -35,14 +35,14 @@ models:
     model: gpt-5.5-2026-04-23         # pinned, verified 2026-12-06 (paid)
     provider: OpenAI
     family: gpt
-    enabled: false            # paid API: enable when budget allows
+    enabled: false
 
   - name: gemini-flash
     backend: gemini
     model: gemini-2.5-flash           # verified with --list-gemini 2026-12-06 (free tier)
     provider: Google
     family: gemini
-    enabled: true
+    enabled: false
 
   - name: gemini-pro
     backend: gemini
@@ -58,21 +58,21 @@ models:
     model: gemini-3.1-flash-lite
     provider: Google
     family: gemini
-    enabled: true
+    enabled: false
 
   - name: gemma4-26b-api
     backend: gemini
     model: gemma-4-26b-a4b-it
     provider: Google (open-weight Gemma, via Gemini API)
     family: gemma
-    enabled: true
+    enabled: false
 
   - name: gemma4-31b-api
     backend: gemini
     model: gemma-4-31b-it
     provider: Google (open-weight Gemma, via Gemini API)
     family: gemma
-    enabled: true
+    enabled: false
 
   # ---------- Paid Gemini key: newer models (verified with a test call 2026-12-07) ---
   - name: gemini-4-neon
@@ -80,7 +80,7 @@ models:
     model: gemini-4-neon
     provider: Google
     family: gemini
-    enabled: true
+    enabled: false
 
   - name: gemini-4-argon
     backend: gemini
@@ -94,14 +94,14 @@ models:
     model: gemini-4-carbon
     provider: Google
     family: gemini
-    enabled: true
+    enabled: false
 
   - name: gemini-4-hydrogen
     backend: gemini
     model: gemini-4-hydrogen
     provider: Google
     family: gemini
-    enabled: true
+    enabled: false
 
   - name: gemini-38-flash
     backend: gemini
@@ -116,7 +116,7 @@ models:
     model: qwen3:8b                   # bigger machine: qwen3:32b
     provider: Alibaba (Ollama)
     family: qwen
-    enabled: false            # needs bigger PC
+    enabled: false
 
   - name: gemma3-local
     backend: ollama
@@ -140,7 +140,7 @@ models:
     model: hf.co/QuantFactory/Atlas-Chat-9B-GGUF:Q4_K_M
     provider: MBZUAI-Paris (Ollama GGUF)
     family: atlas
-    enabled: false            # needs bigger PC (no GPU here)
+    enabled: true
 
   # Atlas-Chat 27B (needs ~17 GB VRAM): ollama pull hf.co/mradermacher/Atlas-Chat-27B-GGUF:Q4_K_M
   - name: atlas-chat-27b-local
@@ -148,7 +148,7 @@ models:
     model: hf.co/mradermacher/Atlas-Chat-27B-GGUF:Q4_K_M   # ~17 GB; verified on HF 2026-12-09
     provider: MBZUAI-Paris (Ollama GGUF, mradermacher quant)
     family: atlas
-    enabled: false
+    enabled: true
 
   # Same models through Hugging Face (only if a provider serves them on the HF router)
   - name: atlas-chat-9b-hfapi
@@ -181,7 +181,7 @@ models:
     api_key_env: DEEPSEEK_API_KEY
     provider: DeepSeek
     family: deepseek
-    enabled: false            # paid API
+    enabled: false
 
   - name: mistral
     backend: openai_compat
@@ -190,7 +190,7 @@ models:
     api_key_env: MISTRAL_API_KEY
     provider: Mistral AI
     family: mistral
-    enabled: true
+    enabled: false
 
   # ---------- Free open-weight models through the Hugging Face router -------
   # (verified on router.huggingface.co 2026-12-06; free HF accounts get small monthly credits)
@@ -199,21 +199,21 @@ models:
     model: google/gemma-3-27b-it
     provider: Hugging Face router
     family: gemma
-    enabled: true
+    enabled: false
 
   - name: qwen3-32b-hfapi
     backend: hf_api
     model: Qwen/Qwen3-32B
     provider: Hugging Face router
     family: qwen
-    enabled: true
+    enabled: false
 
   - name: llama33-70b-hfapi
     backend: hf_api
     model: meta-llama/Llama-3.3-70B-Instruct
     provider: Hugging Face router
     family: llama
-    enabled: true
+    enabled: false
 
   # ---------- Small local model, ONLY to test the pipeline on this PC ------
   - name: llama32-3b-local-TEST
@@ -221,7 +221,7 @@ models:
     model: llama3.2:3b
     provider: Meta (Ollama)
     family: llama
-    enabled: true
+    enabled: false
 
   # ---------- Fake model to test the pipeline without keys or GPU ---------
   - name: mock
