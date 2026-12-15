@@ -161,9 +161,9 @@ Each file is written by one model only (no fallback). JSON and CSV have English 
 
 | Config | Model | Output |
 |---|---|---|
-| `config/generation_darija100_gemini.yaml` | Gemini 4 Argon (paid API) | `data/generated/ham_darija100_gemini.json` / `.csv` |
-| `config/generation_darija100_atlas27b.yaml` | Atlas-Chat 27B (Ollama, GPU) | `data/generated/ham_darija100_atlas27b.json` / `.csv` |
-| `config/generation_darija100_atlas9b.yaml` | Atlas-Chat 9B (Ollama, GPU) | `data/generated/ham_darija100_atlas9b.json` / `.csv` |
+| `config/generation_darija100_gemini.yaml` | Gemini 4 Argon (paid API) | `data/generated/ham_darija100_gemini.json` / `.csv` / `.xlsx` |
+| `config/generation_darija100_atlas27b.yaml` | Atlas-Chat 27B (Ollama, GPU) | `data/generated/ham_darija100_atlas27b.json` / `.csv` / `.xlsx` |
+| `config/generation_darija100_atlas9b.yaml` | Atlas-Chat 9B (Ollama, GPU) | `data/generated/ham_darija100_atlas9b.json` / `.csv` / `.xlsx` |
 
 ```bash
 git pull

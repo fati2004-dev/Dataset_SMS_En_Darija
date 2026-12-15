@@ -48,7 +48,7 @@ EN_COLUMNS = {
     "assistance_ia": "ai_assisted", "cout_usd": "cost_usd", "latence_s": "latency_s",
     "ecriture_detectee": "detected_script", "taux_darija_auto": "darija_score_auto",
     "darija_verdict_auto": "darija_verdict_auto", "longueur": "length_chars", "longueur_ok": "length_ok",
-    "statut_revue": "review_status", "note_naturalite": "naturalness_score", "note_coherence": "coherence_score",
+    "statut_revue": "review_status", "darija_ok": "darija_ok", "note_naturalite": "naturalness_score", "note_coherence": "coherence_score",
     "note_orthographe": "spelling_score", "note_registre": "register_score", "decision": "decision",
     "correction": "correction", "justification": "justification", "relecteur_id": "reviewer_id",
 }
@@ -66,7 +66,7 @@ def to_english(rec: dict) -> dict:
     return {EN_COLUMNS.get(k, k): v for k, v in r.items()}
 
 
-REVIEW_FIELDS = ["note_naturalite", "note_coherence", "note_orthographe", "note_registre",
+REVIEW_FIELDS = ["darija_ok", "note_naturalite", "note_coherence", "note_orthographe", "note_registre",
                  "decision", "correction", "justification", "relecteur_id"]
 
 
@@ -237,6 +237,34 @@ class Generator:
         return True
 
 
+def write_xlsx(df: pd.DataFrame, path, text_col: str) -> None:
+    """Excel table: one column per field, Darija text right-to-left and wrapped, filters, frozen header."""
+    from openpyxl.styles import Alignment, Font, PatternFill
+    from openpyxl.utils import get_column_letter
+
+    with pd.ExcelWriter(path, engine="openpyxl") as xw:
+        df.to_excel(xw, index=False, sheet_name="sms")
+        ws = xw.sheets["sms"]
+        ws.freeze_panes = "B2"
+        ws.auto_filter.ref = ws.dimensions
+        head = PatternFill("solid", fgColor="0B5D3B")
+        for c in ws[1]:
+            c.font, c.fill = Font(bold=True, color="FFFFFF"), head
+            c.alignment = Alignment(vertical="center", wrap_text=True)
+        for i, col in enumerate(df.columns, start=1):
+            letter = get_column_letter(i)
+            if col == text_col:
+                ws.column_dimensions[letter].width = 70
+                for c in ws[letter][1:]:
+                    c.alignment = Alignment(horizontal="right", vertical="top", wrap_text=True, readingOrder=2)
+                    c.font = Font(name="Arial", size=12)
+            else:
+                longest = max([len(str(col))] + [len(str(x)) for x in df[col].head(200)])
+                ws.column_dimensions[letter].width = min(max(10, longest + 2), 40)
+                for c in ws[letter][1:]:
+                    c.alignment = Alignment(vertical="top", wrap_text=longest > 40)
+
+
 def export(cfg: dict) -> None:
     v = cfg["dataset_version"]
     out = p(cfg["out_dir"])
@@ -244,6 +272,9 @@ def export(cfg: dict) -> None:
     if not src.exists():
         raise SystemExit("Nothing generated yet.")
     recs = sorted((json.loads(l) for l in open(src, encoding="utf-8")), key=lambda r: r["sms_id"])
+    for r in recs:  # rows written before a review column existed get it empty
+        for f in REVIEW_FIELDS:
+            r.setdefault(f, "")
     en = cfg.get("language") == "en"
     if en:
         recs = [to_english(r) for r in recs]
@@ -251,11 +282,12 @@ def export(cfg: dict) -> None:
     (out / f"ham_{v}.json").write_text(json.dumps(recs, ensure_ascii=False, indent=2), encoding="utf-8")
     df = pd.DataFrame(recs)
     df.to_csv(out / f"ham_{v}.csv", index=False, encoding="utf-8-sig", quoting=csv.QUOTE_NONNUMERIC)
+    write_xlsx(df, out / f"ham_{v}.xlsx", text_col="text" if en else "texte_original")
     try:
         shown = out.relative_to(p("."))
     except ValueError:
         shown = out
-    print(f"\nExported {len(recs)} SMS -> {shown}/ham_{v}.json and .csv")
+    print(f"\nExported {len(recs)} SMS -> {shown}/ham_{v}.json, .csv and .xlsx")
     print(df[script_col].value_counts().to_string(), "\n")
     shares = df[model_col].value_counts(normalize=True).round(3)
     print(shares.to_string())
