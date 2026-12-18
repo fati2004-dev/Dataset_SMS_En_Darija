@@ -25,4 +25,4 @@ roles:
   - {model: qwen3-local,          role: generateur_secondaire,  share: 0.15}
 fallback_model: atlas-chat-9b-local   # "secours local" (CDC 6)
 
-out_dir: data/generated
+out_dir: data/generated/HAM/earlier_batches

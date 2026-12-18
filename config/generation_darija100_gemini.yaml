@@ -1,7 +1,7 @@
 # 100 HAM SMS in Moroccan Darija, Arabic script, written ONLY by Gemini 4 Argon (paid Gemini API).
 # Same 100 situations as the other two files (20 CDC families x 5), same prompt, same seed -> comparable.
 # Run:  python -m src.generate_ham --config config/generation_darija100_gemini.yaml --workers 3
-# Output: data/generated/ham_darija100_gemini.json and .csv (English columns and values, SMS text in Darija)
+# Output: data/generated/HAM/<model folder>/ham_darija100_gemini.json and .csv (English columns and values, SMS text in Darija)
 dataset_version: darija100_gemini
 language: en
 classe: HAM
@@ -24,4 +24,4 @@ roles:
   - {model: gemini-4-argon, role: generateur_principal, share: 1.0}
 fallback_model: null               # no backup: every SMS in this file comes from gemini-4-argon
 
-out_dir: data/generated
+out_dir: data/generated/HAM/gemini_4_argon

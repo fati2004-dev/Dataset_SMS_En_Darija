@@ -27,4 +27,4 @@ roles:
   - {model: gemma4-31b-api,        role: generateur_secondaire,  share: 0.20}
 fallback_model: gemini-31-flash-lite
 
-out_dir: data/generated
+out_dir: data/generated/HAM/earlier_batches

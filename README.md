@@ -161,9 +161,9 @@ Each file is written by one model only (no fallback). JSON and CSV have English 
 
 | Config | Model | Output |
 |---|---|---|
-| `config/generation_darija100_gemini.yaml` | Gemini 4 Argon (paid API) | `data/generated/ham_darija100_gemini.json` / `.csv` |
-| `config/generation_darija100_atlas27b.yaml` | Atlas-Chat 27B (Ollama, GPU) | `data/generated/ham_darija100_atlas27b.json` / `.csv` |
-| `config/generation_darija100_atlas9b.yaml` | Atlas-Chat 9B (Ollama, GPU) | `data/generated/ham_darija100_atlas9b.json` / `.csv` |
+| `config/generation_darija100_gemini.yaml` | Gemini 4 Argon (paid API) | `data/generated/HAM/gemini_4_argon/ham_darija100_gemini.json` / `.csv` |
+| `config/generation_darija100_atlas27b.yaml` | Atlas-Chat 27B (Ollama, GPU) | `data/generated/HAM/atlas_chat_27b/ham_darija100_atlas27b.json` / `.csv` |
+| `config/generation_darija100_atlas9b.yaml` | Atlas-Chat 9B (Ollama, GPU) | `data/generated/HAM/atlas_chat_9b/ham_darija100_atlas9b.json` / `.csv` |
 
 ```bash
 git pull
@@ -176,8 +176,8 @@ python -m src.generate_ham --config config/generation_darija100_atlas9b.yaml --w
 ```
 
 Each run is resumable: run the same command again to finish the SMS that failed.
-`data/generated/` holds only the dataset (`.json` + `.csv`); working files (frozen plan, resumable log, rejected attempts) are in `data/work/`.
-An earlier attempt (37 SMS, Gemini 4 Argon, French catalog, prompt v3) is kept as `ham_darija100_v1.*`.
+`data/generated/HAM/` holds the HAM dataset, one folder per model (see `data/generated/HAM/README.md`); `data/generated/SPAM/` is for the SPAM batches. Working files (frozen plan, resumable log, rejected attempts) are in `data/work/`.
+An earlier attempt (37 SMS, Gemini 4 Argon, French catalog, prompt v3) is kept in `data/generated/HAM/earlier_batches/`.
 
 ---
 

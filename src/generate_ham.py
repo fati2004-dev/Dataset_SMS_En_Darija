@@ -283,6 +283,10 @@ def export(cfg: dict) -> None:
     out = p(cfg["out_dir"])
     out.mkdir(parents=True, exist_ok=True)
     src = work_dir(cfg) / f"ham_{v}.jsonl"
+    for ext in ("json", "csv", "xlsx"):  # an older export of this batch at the top of data/generated
+        old = p("data/generated") / f"ham_{v}.{ext}"
+        if old.exists() and old.parent.resolve() != out.resolve():
+            old.unlink()
     if not src.exists():
         raise SystemExit("Nothing generated yet.")
     recs = sorted((json.loads(l) for l in open(src, encoding="utf-8")), key=lambda r: r["sms_id"])
