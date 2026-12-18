@@ -7,7 +7,8 @@
     python -m src.generate_ham --target 50 --roles mock   # quick test without keys
 
 Outputs (data/generated/):
-    ham_plan_v1.csv        frozen plan: scenario, écriture, longueur, registre, model for every SMS
+    data/generated/ham_v1.json / .csv   the dataset (only these two files)
+    data/work/ham_plan_v1.csv        frozen plan: scenario, écriture, longueur, registre, model for every SMS
     ham_v1.jsonl           append-only log of accepted SMS (source of truth, resumable)
     ham_v1_rejected.jsonl  every rejected attempt + reason (useful for the paper's methods section)
     ham_v1.json / .csv     final export with provenance + empty human-review columns
@@ -119,14 +120,26 @@ def build_plan(cfg: dict, roles: list[dict]) -> list[dict]:
     return plan
 
 
+def work_dir(cfg: dict):
+    """Working files (frozen plan, resumable log, rejected attempts) live apart from the dataset."""
+    d = p(cfg.get("work_dir", "data/work"))
+    d.mkdir(parents=True, exist_ok=True)
+    v, out = cfg["dataset_version"], p(cfg["out_dir"])
+    for name in (f"ham_{v}.jsonl", f"ham_{v}_rejected.jsonl", f"ham_plan_{v}.csv"):  # files from older runs
+        old, new = out / name, d / name
+        if old.exists() and not new.exists() and old != new:
+            old.replace(new)
+    return d
+
+
 class Generator:
     def __init__(self, cfg: dict, backends: dict, fallback: str | None):
         self.cfg, self.backends, self.fallback = cfg, backends, fallback
         out = p(cfg["out_dir"])
         out.mkdir(parents=True, exist_ok=True)
         v = cfg["dataset_version"]
-        self.accepted_f = out / f"ham_{v}.jsonl"
-        self.rejected_f = out / f"ham_{v}_rejected.jsonl"
+        self.accepted_f = work_dir(cfg) / f"ham_{v}.jsonl"
+        self.rejected_f = work_dir(cfg) / f"ham_{v}_rejected.jsonl"
         self.template = load_prompt("T1", cfg["prompt_version"])
         self.lock = threading.Lock()
         self.shingles: dict[str, list[set]] = {}
@@ -268,7 +281,8 @@ def write_xlsx(df: pd.DataFrame, path, text_col: str) -> None:
 def export(cfg: dict) -> None:
     v = cfg["dataset_version"]
     out = p(cfg["out_dir"])
-    src = out / f"ham_{v}.jsonl"
+    out.mkdir(parents=True, exist_ok=True)
+    src = work_dir(cfg) / f"ham_{v}.jsonl"
     if not src.exists():
         raise SystemExit("Nothing generated yet.")
     recs = sorted((json.loads(l) for l in open(src, encoding="utf-8")), key=lambda r: r["sms_id"])
@@ -280,14 +294,18 @@ def export(cfg: dict) -> None:
         recs = [to_english(r) for r in recs]
     script_col, model_col = ("script", "model") if en else ("ecriture", "modele")
     (out / f"ham_{v}.json").write_text(json.dumps(recs, ensure_ascii=False, indent=2), encoding="utf-8")
+    text_col = "text" if en else "texte_original"
+    for r in recs:  # one SMS = one CSV line: line breaks inside the SMS become spaces
+        r[text_col] = " ".join(str(r[text_col]).split())
     df = pd.DataFrame(recs)
     df.to_csv(out / f"ham_{v}.csv", index=False, encoding="utf-8-sig", quoting=csv.QUOTE_NONNUMERIC)
-    write_xlsx(df, out / f"ham_{v}.xlsx", text_col="text" if en else "texte_original")
+    if cfg.get("xlsx"):
+        write_xlsx(df, out / f"ham_{v}.xlsx", text_col=text_col)
     try:
         shown = out.relative_to(p("."))
     except ValueError:
         shown = out
-    print(f"\nExported {len(recs)} SMS -> {shown}/ham_{v}.json, .csv and .xlsx")
+    print(f"\nExported {len(recs)} SMS -> {shown}/ham_{v}.json and .csv")
     print(df[script_col].value_counts().to_string(), "\n")
     shares = df[model_col].value_counts(normalize=True).round(3)
     print(shares.to_string())
@@ -327,7 +345,7 @@ def main():
         if r["share"] / tot > cfg["max_share_per_model"] + 1e-9 and len(roles) > 1:
             raise SystemExit(f"{r['model']} share {r['share'] / tot:.0%} exceeds the {cfg['max_share_per_model']:.0%} cap (CDC 6)")
 
-    plan_f = p(cfg["out_dir"]) / f"ham_plan_{cfg['dataset_version']}.csv"
+    plan_f = work_dir(cfg) / f"ham_plan_{cfg['dataset_version']}.csv"
     plan_f.parent.mkdir(parents=True, exist_ok=True)
     if plan_f.exists() and not a.target and not a.roles:
         plan = pd.read_csv(plan_f, encoding="utf-8-sig").to_dict("records")
@@ -345,7 +363,7 @@ def main():
         cfg["fallback_model"] = None if a.fallback.lower() == "none" else a.fallback
     if a.model:  # reassign only what is not generated yet
         done_ids = set()
-        acc_f = p(cfg["out_dir"]) / f"ham_{cfg['dataset_version']}.jsonl"
+        acc_f = work_dir(cfg) / f"ham_{cfg['dataset_version']}.jsonl"
         if acc_f.exists():
             done_ids = {json.loads(l)["sms_id"] for l in open(acc_f, encoding="utf-8")}
         for s_ in plan:
@@ -376,7 +394,7 @@ def main():
         ex.shutdown(wait=False, cancel_futures=True)
         print("\nStopped. Rerun the same command to resume.")
     if failed:
-        print(f"{failed} slot(s) failed after retries - rerun to retry them (see ham_*_rejected.jsonl for reasons).")
+        print(f"{failed} slot(s) failed after retries - rerun to retry them (reasons in data/work/ham_*_rejected.jsonl).")
     export(cfg)
 
 

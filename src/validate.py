@@ -58,7 +58,7 @@ def main():
     nd = {fam: near_duplicate_rate(g["texte_original"].tolist(), cfg["near_duplicate_threshold"]) for fam, g in df.groupby("famille")}
     add("Quasi-doublons par famille = 0", max(nd.values()) == 0, f"max {max(nd.values()):.2%}")
 
-    files = [out / f"ham_{v}.json", out / f"ham_{v}.csv", out / f"ham_plan_{v}.csv"]
+    files = [out / f"ham_{v}.json", out / f"ham_{v}.csv", p(cfg.get("work_dir", "data/work")) / f"ham_plan_{v}.csv"]
     with open(out / "checksums_sha256.txt", "w", encoding="utf-8") as f:
         for fp in files:
             if fp.exists():

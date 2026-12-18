@@ -3,3 +3,6 @@
 __pycache__/
 *.pyc
 review/_key_DO_NOT_OPEN.csv
+
+# generation work files: rejected attempts stay local
+data/work/*_rejected.jsonl
